@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T09:52:39.571607+00:00",
+  "fetched_at": "2026-11-30T23:25:07.514888+00:00",
   "meta": {
     "filer": "Bridgewater Associates, LP",
     "cik": "0001350694",
@@ -16722,13 +16722,13 @@
       "cusips": [
         "668074305"
       ],
-      "issuer_cik": "0001993004",
-      "ticker": "NWE",
+      "issuer_cik": "0002073913",
+      "ticker": "NWCYY",
       "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "NorthWestern Energy Group",
+      "name": "North West Co",
       "tickers": [
-        "NWE"
+        "NWCYY"
       ],
       "classes": [
         "COM NEW"
@@ -36247,7 +36247,7 @@
       "issuer": "NORTHWESTERN ENERGY GROUP IN",
       "title": "COM NEW",
       "cusip": "668074305",
-      "ticker": "NWE",
+      "ticker": "NWCYY",
       "put_call": "",
       "shares_before": 49915.0,
       "shares_after": 51457.0,

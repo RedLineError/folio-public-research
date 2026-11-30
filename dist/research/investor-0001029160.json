@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T09:52:52.949081+00:00",
+  "fetched_at": "2026-11-30T23:25:09.551653+00:00",
   "meta": {
     "filer": "SOROS FUND MANAGEMENT LLC",
     "cik": "0001029160",
@@ -3986,18 +3986,15 @@
       "cusips": [
         "45826H109"
       ],
-      "issuer_cik": "0001114483",
-      "ticker": "ITGR",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Integer Holdings",
-      "tickers": [
-        "ITGR"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Integer Hldgs",
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "MIDERA FOOD PROCESSING INC",
@@ -7328,7 +7325,7 @@
       "issuer": "INTEGER HLDGS CORP",
       "title": "COM",
       "cusip": "45826H109",
-      "ticker": "ITGR",
+      "ticker": null,
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 48927.0,

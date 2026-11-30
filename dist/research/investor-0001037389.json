@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T09:52:58.790267+00:00",
+  "fetched_at": "2026-11-30T23:25:13.252390+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -11285,18 +11285,15 @@
       "cusips": [
         "695127100"
       ],
-      "issuer_cik": "0001396814",
-      "ticker": "PCRX",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Pacira BioSciences",
-      "tickers": [
-        "PCRX"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Pacira Biosciences",
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "BANDWIDTH INC",
@@ -32652,13 +32649,13 @@
       "cusips": [
         "668074305"
       ],
-      "issuer_cik": "0001993004",
-      "ticker": "NWE",
+      "issuer_cik": "0002073913",
+      "ticker": "NWCYY",
       "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "NorthWestern Energy Group",
+      "name": "North West Co",
       "tickers": [
-        "NWE"
+        "NWCYY"
       ],
       "classes": [
         "COM NEW"
@@ -45137,14 +45134,11 @@
       "cusips": [
         "92512J106"
       ],
-      "issuer_cik": "0001690639",
-      "ticker": "VBNK",
-      "ticker_source": "name-prefix",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
-      "name": "VersaBank",
-      "tickers": [
-        "VBNK"
-      ],
+      "name": "Versabank New",
+      "tickers": [],
       "classes": [
         "COM"
       ],
@@ -46397,14 +46391,11 @@
       "cusips": [
         "75120L209"
       ],
-      "issuer_cik": "0001739410",
-      "ticker": "AVZO",
-      "ticker_source": "name",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
       "name": "Rallybio",
-      "tickers": [
-        "AVZO"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
@@ -50231,18 +50222,15 @@
       "cusips": [
         "G5698W116"
       ],
-      "issuer_cik": "0001096056",
-      "ticker": "LXFR",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Luxfer Holdings",
-      "tickers": [
-        "LXFR"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Luxfer Hldgs",
+      "tickers": [],
       "classes": [
         "SHS"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "BLUE OWL TECHNOLOGY FIN CORP",
@@ -51503,13 +51491,13 @@
       "cusips": [
         "26942G100"
       ],
-      "issuer_cik": "0001478454",
-      "ticker": "EBMT",
+      "issuer_cik": "0001050441",
+      "ticker": "EGBN",
       "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "Eagle Bancorp Montana",
+      "name": "Eagle Bancorp",
       "tickers": [
-        "EBMT"
+        "EGBN"
       ],
       "classes": [
         "COM"
@@ -65341,18 +65329,15 @@
       "cusips": [
         "82536T107"
       ],
-      "issuer_cik": "0001351636",
-      "ticker": "SSTI",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Soundthinking",
-      "tickers": [
-        "SSTI"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "SCHNEIDER NATIONAL INC",
@@ -70353,18 +70338,15 @@
       "cusips": [
         "33749P507"
       ],
-      "issuer_cik": "0001604191",
-      "ticker": "GRDX",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "GridAI Technologies",
-      "tickers": [
-        "GRDX"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Gridai Technologies",
+      "tickers": [],
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "BROADCOM INC",
@@ -71574,18 +71556,15 @@
       "cusips": [
         "702712209"
       ],
-      "issuer_cik": "0001787297",
-      "ticker": "PASG",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Passage BIO",
-      "tickers": [
-        "PASG"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Passage Bio",
+      "tickers": [],
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ZURA BIO LTD",
@@ -78483,7 +78462,7 @@
       "issuer_cik": "0001819438",
       "ticker": "GWHTQ",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "ESS Tech",
       "tickers": [
         "GWHTQ"
@@ -78491,7 +78470,7 @@
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     }
   ],
   "changes": [
@@ -103084,7 +103063,7 @@
       "issuer": "NORTHWESTERN ENERGY GROUP IN",
       "title": "COM NEW",
       "cusip": "668074305",
-      "ticker": "NWE",
+      "ticker": "NWCYY",
       "put_call": "",
       "shares_before": 15326.0,
       "shares_after": 104826.0,
@@ -106752,7 +106731,7 @@
       "issuer": "LUXFER HLDGS PLC",
       "title": "SHS",
       "cusip": "G5698W116",
-      "ticker": "LXFR",
+      "ticker": null,
       "put_call": "",
       "shares_before": 28558.0,
       "shares_after": 107800.0,
@@ -114242,7 +114221,7 @@
       "issuer": "PACIRA BIOSCIENCES INC",
       "title": "COM",
       "cusip": "695127100",
-      "ticker": "PCRX",
+      "ticker": null,
       "put_call": "",
       "shares_before": 1733801.0,
       "shares_after": 1671901.0,
@@ -122740,7 +122719,7 @@
       "issuer": "VERSABANK NEW",
       "title": "COM",
       "cusip": "92512J106",
-      "ticker": "VBNK",
+      "ticker": null,
       "put_call": "",
       "shares_before": 154100.0,
       "shares_after": 124756.0,
@@ -123174,7 +123153,7 @@
       "issuer": "RALLYBIO CORP",
       "title": "COM",
       "cusip": "75120L209",
-      "ticker": "AVZO",
+      "ticker": null,
       "put_call": "",
       "shares_before": 199907.0,
       "shares_after": 146025.0,
@@ -123272,7 +123251,7 @@
       "issuer": "EAGLE BANCORP MONT INC",
       "title": "COM",
       "cusip": "26942G100",
-      "ticker": "EBMT",
+      "ticker": "EGBN",
       "put_call": "",
       "shares_before": 131331.0,
       "shares_after": 79700.0,
@@ -127402,7 +127381,7 @@
       "issuer": "GRIDAI TECHNOLOGIES CORP",
       "title": "COM NEW",
       "cusip": "33749P507",
-      "ticker": "GRDX",
+      "ticker": null,
       "put_call": "",
       "shares_before": 176300.0,
       "shares_after": 70423.0,
@@ -128046,7 +128025,7 @@
       "issuer": "SOUNDTHINKING INC",
       "title": "COM",
       "cusip": "82536T107",
-      "ticker": "SSTI",
+      "ticker": null,
       "put_call": "",
       "shares_before": 61132.0,
       "shares_after": 57932.0,
@@ -129320,7 +129299,7 @@
       "issuer": "PASSAGE BIO INC",
       "title": "COM NEW",
       "cusip": "702712209",
-      "ticker": "PASG",
+      "ticker": null,
       "put_call": "",
       "shares_before": 47892.0,
       "shares_after": 46892.0,
