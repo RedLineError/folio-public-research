@@ -1,8 +1,32 @@
 {
   "year": 2026,
-  "fetched_at": "2026-11-30T23:24:51.456285+00:00",
+  "fetched_at": "2026-12-01T16:06:38.096904+00:00",
   "source": "U.S. House Clerk",
   "filings": [
+    {
+      "doc_id": "20037919",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Taylor",
+      "first": "David J.",
+      "name": "Hon. David J. Taylor",
+      "district": "OH02",
+      "year": 2026,
+      "filed": "2026-11-29",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
+    },
+    {
+      "doc_id": "20036857",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "DelBene",
+      "first": "Suzan K.",
+      "name": "Hon. Suzan K. DelBene",
+      "district": "WA01",
+      "year": 2026,
+      "filed": "2026-11-27",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf"
+    },
     {
       "doc_id": "20036908",
       "type": "P",
