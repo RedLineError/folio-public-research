@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T13:54:03.053032+00:00",
+  "fetched_at": "2026-12-03T16:37:05.884600+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -20220,7 +20220,7 @@
       "issuer_cik": "0001056288",
       "ticker": "FHI",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "Federated Hermes",
       "tickers": [
         "FHI"
@@ -20228,7 +20228,7 @@
       "classes": [
         "CL B"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "KORN FERRY",
@@ -21820,18 +21820,15 @@
       "cusips": [
         "130788102"
       ],
-      "issuer_cik": "0001035201",
-      "ticker": "CWT",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "California Water Service Group",
-      "tickers": [
-        "CWT"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "California Wtr Svc Group",
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "TC ENERGY CORP",
@@ -27313,16 +27310,16 @@
       ],
       "issuer_cik": "0001173420",
       "ticker": "NG",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Novagold Resources",
+      "ticker_source": "name-prefix",
+      "ticker_check": true,
+      "name": "NovaGold",
       "tickers": [
         "NG"
       ],
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "XENON PHARMACEUTICALS INC",
@@ -48895,18 +48892,15 @@
       "cusips": [
         "918090101"
       ],
-      "issuer_cik": "0001739566",
-      "ticker": "UTZ",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Utz Brands",
-      "tickers": [
-        "UTZ"
-      ],
+      "tickers": [],
       "classes": [
         "COM CL A"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "HALEON PLC",
@@ -77091,14 +77085,11 @@
       "cusips": [
         "M2R51X124"
       ],
-      "issuer_cik": "0001631487",
-      "ticker": "OPHI",
-      "ticker_source": "name-prefix",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
-      "name": "CollPlant Biotechnologies",
-      "tickers": [
-        "OPHI"
-      ],
+      "name": "Collplant Biotechnologies Lt",
+      "tickers": [],
       "classes": [
         "SHS NEW"
       ],
@@ -86529,7 +86520,7 @@
       "issuer": "COLLPLANT BIOTECHNOLOGIES LT",
       "title": "SHS NEW",
       "cusip": "M2R51X124",
-      "ticker": "OPHI",
+      "ticker": null,
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 10300.0,
@@ -94397,7 +94388,7 @@
       "issuer": "COLLPLANT BIOTECHNOLOGIES LT",
       "title": "SHS NEW",
       "cusip": "M2R51X116",
-      "ticker": "OPHI",
+      "ticker": null,
       "put_call": "",
       "shares_before": 61500.0,
       "shares_after": 0.0,
@@ -100613,7 +100604,7 @@
       "issuer": "CALIFORNIA WTR SVC GROUP",
       "title": "COM",
       "cusip": "130788102",
-      "ticker": "CWT",
+      "ticker": null,
       "put_call": "",
       "shares_before": 144200.0,
       "shares_after": 348400.0,
@@ -124595,7 +124586,7 @@
       "issuer": "UTZ BRANDS INC",
       "title": "COM CL A",
       "cusip": "918090101",
-      "ticker": "UTZ",
+      "ticker": null,
       "put_call": "",
       "shares_before": 161600.0,
       "shares_after": 147900.0,
