@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-04T17:59:44.678258+00:00",
+  "filing": {
+    "doc_id": "20037954",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Miller",
+    "first": "Max",
+    "name": "Hon. Max Miller",
+    "district": "OH07",
+    "year": 2026,
+    "filed": "2026-12-03",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf"
+  },
+  "report": {
+    "name": "Hon. Max Miller",
+    "status": "Member",
+    "district": "OH07",
+    "doc_id": "20037954",
+    "filed": "2026-12-03",
+    "rows": [
+      {
+        "owner": "",
+        "owner_name": "self",
+        "type": "S (partial)",
+        "type_name": "partial sale",
+        "date": "2026-11-05",
+        "notified": "2026-12-03",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": "2012 Trust",
+        "description": "distribution of $1,423.90",
+        "ticker": null,
+        "asset_type": "HN",
+        "asset": "AIX Ventures Fund II, LP (GLAS Funds, LP)",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "days_to_disclose": 28,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}
