@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:00:29.537194+00:00",
+  "fetched_at": "2026-12-05T00:59:43.280928+00:00",
   "meta": {
     "filer": "MARKEL GROUP INC.",
     "cik": "0001096343",
@@ -153,13 +153,13 @@
       "cusips": [
         "11271J107"
       ],
-      "issuer_cik": "0001001085",
-      "ticker": "BN",
-      "ticker_source": "name",
+      "issuer_cik": "0001406234",
+      "ticker": "BIPH",
+      "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "Brookfield",
+      "name": "Brookfield Infrastructure Partners",
       "tickers": [
-        "BN"
+        "BIPH"
       ],
       "classes": [
         "CL A LTD VT SH"
@@ -1035,14 +1035,11 @@
       "cusips": [
         "113004105"
       ],
-      "issuer_cik": "0001001085",
-      "ticker": "BN",
-      "ticker_source": "name-prefix",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
-      "name": "Brookfield",
-      "tickers": [
-        "BN"
-      ],
+      "name": "Brookfield Asset Managmt",
+      "tickers": [],
       "classes": [
         "CL A LMT VTG SHS"
       ],
@@ -4509,7 +4506,7 @@
       "issuer": "BROOKFIELD ASSET MANAGMT LTD",
       "title": "CL A LMT VTG SHS",
       "cusip": "113004105",
-      "ticker": "BN",
+      "ticker": null,
       "put_call": "",
       "shares_before": 2193953.0,
       "shares_after": 2173953.0,
@@ -4621,7 +4618,7 @@
       "issuer": "BROOKFIELD CORP",
       "title": "CL A LTD VT SH",
       "cusip": "11271J107",
-      "ticker": "BN",
+      "ticker": "BIPH",
       "put_call": "",
       "shares_before": 13073609.0,
       "shares_after": 13073609.0,

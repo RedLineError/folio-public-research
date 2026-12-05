@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:00:20.128015+00:00",
+  "fetched_at": "2026-12-05T00:59:41.669188+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -20220,7 +20220,7 @@
       "issuer_cik": "0001056288",
       "ticker": "FHI",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Federated Hermes",
       "tickers": [
         "FHI"
@@ -20228,7 +20228,7 @@
       "classes": [
         "CL B"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "KORN FERRY",
@@ -23275,18 +23275,15 @@
       "cusips": [
         "Y62132108"
       ],
-      "issuer_cik": "0001581804",
-      "ticker": "NVGS",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Navigator Holdings",
-      "tickers": [
-        "NVGS"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Navigator Hldgs",
+      "tickers": [],
       "classes": [
         "SHS"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "HARMONIC INC",
@@ -29132,7 +29129,7 @@
       "ticker": "VRDN",
       "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "Viridian Therapeutics, Inc.DE",
+      "name": "Viridian Therapeutics, Inc.\\DE",
       "tickers": [
         "VRDN"
       ],
@@ -36436,13 +36433,13 @@
       "cusips": [
         "11271J107"
       ],
-      "issuer_cik": "0001001085",
-      "ticker": "BN",
-      "ticker_source": "name",
+      "issuer_cik": "0001406234",
+      "ticker": "BIPH",
+      "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "Brookfield",
+      "name": "Brookfield Infrastructure Partners",
       "tickers": [
-        "BN"
+        "BIPH"
       ],
       "classes": [
         "CL A LTD VT SH"
@@ -80962,7 +80959,7 @@
       "issuer": "BROOKFIELD CORP",
       "title": "CL A LTD VT SH",
       "cusip": "11271J107",
-      "ticker": "BN",
+      "ticker": "BIPH",
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 151745.0,
@@ -100912,7 +100909,7 @@
       "issuer": "NAVIGATOR HLDGS LTD",
       "title": "SHS",
       "cusip": "Y62132108",
-      "ticker": "NVGS",
+      "ticker": null,
       "put_call": "",
       "shares_before": 483988.0,
       "shares_after": 622301.0,

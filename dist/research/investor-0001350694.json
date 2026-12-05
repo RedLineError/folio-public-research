@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:00:03.100186+00:00",
+  "fetched_at": "2026-12-05T00:59:36.531975+00:00",
   "meta": {
     "filer": "Bridgewater Associates, LP",
     "cik": "0001350694",
@@ -21372,14 +21372,11 @@
       "cusips": [
         "113004105"
       ],
-      "issuer_cik": "0001001085",
-      "ticker": "BN",
-      "ticker_source": "name-prefix",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
-      "name": "Brookfield",
-      "tickers": [
-        "BN"
-      ],
+      "name": "Brookfield Asset Managmt",
+      "tickers": [],
       "classes": [
         "CL A LMT VTG SHS"
       ],
@@ -40909,7 +40906,7 @@
       "issuer": "BROOKFIELD ASSET MANAGMT LTD",
       "title": "CL A LMT VTG SHS",
       "cusip": "113004105",
-      "ticker": "BN",
+      "ticker": null,
       "put_call": "",
       "shares_before": 67547.0,
       "shares_after": 27282.0,
