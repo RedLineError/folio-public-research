@@ -1,6 +1,6 @@
 {
   "catalog": {
-    "updated_at": "2026-12-07T21:56:28.344065+00:00",
+    "updated_at": "2026-12-08T07:44:48.813184+00:00",
     "filers": [
       {
         "cik": "0001067983",
@@ -203,7 +203,7 @@
   },
   "investors": {
     "0001067983": {
-      "fetched_at": "2026-12-07T21:56:15.860659+00:00",
+      "fetched_at": "2026-12-08T07:44:08.701938+00:00",
       "meta": {
         "filer": "BERKSHIRE HATHAWAY INC",
         "cik": "0001067983",
@@ -1504,9 +1504,45 @@
   "congress": {
     "2026": {
       "year": 2026,
-      "fetched_at": "2026-12-07T21:56:15.365752+00:00",
+      "fetched_at": "2026-12-08T07:43:49.399845+00:00",
       "source": "U.S. House Clerk",
       "filings": [
+        {
+          "doc_id": "20037961",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Kelly",
+          "first": "Mike",
+          "name": "Hon. Mike Kelly",
+          "district": "PA16",
+          "year": 2026,
+          "filed": "2026-12-04",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
+        },
+        {
+          "doc_id": "20037960",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Doggett",
+          "first": "Lloyd",
+          "name": "Hon. Lloyd Doggett",
+          "district": "TX37",
+          "year": 2026,
+          "filed": "2026-12-04",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
+        },
+        {
+          "doc_id": "20035057",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Steube",
+          "first": "Greg",
+          "name": "Hon. Greg Steube",
+          "district": "FL17",
+          "year": 2026,
+          "filed": "2026-12-04",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
+        },
         {
           "doc_id": "20037958",
           "type": "P",

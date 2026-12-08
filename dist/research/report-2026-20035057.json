@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-08T07:43:49.833298+00:00",
+  "filing": {
+    "doc_id": "20035057",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Steube",
+    "first": "Greg",
+    "name": "Hon. Greg Steube",
+    "district": "FL17",
+    "year": 2026,
+    "filed": "2026-12-04",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
+  },
+  "report": {
+    "name": "Hon. Greg Steube",
+    "status": "Member",
+    "district": "FL17",
+    "doc_id": "20035057",
+    "filed": "2026-12-04",
+    "rows": [
+      {
+        "owner": "SP",
+        "owner_name": "spouse",
+        "type": "S",
+        "type_name": "sale",
+        "date": "2026-10-29",
+        "notified": "2026-11-30",
+        "amount": "$15,001 - $50,000",
+        "status": "New",
+        "account": "INVESTMENT",
+        "ticker": "PNFP",
+        "asset_type": "ST",
+        "asset": "Pinnacle Financial Partners, Inc. - Common Stock",
+        "amount_low": 15001,
+        "amount_high": 50000,
+        "description": null,
+        "days_to_disclose": 36,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}
