@@ -1,0 +1,24 @@
+{
+  "fetched_at": "2026-12-09T21:00:51.325199+00:00",
+  "filing": {
+    "doc_id": "9116421",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Rogers",
+    "first": "Harold Dallas",
+    "name": "Hon. Harold Dallas Rogers",
+    "district": "KY05",
+    "year": 2026,
+    "filed": "2026-12-03",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf"
+  },
+  "report": {
+    "name": null,
+    "status": null,
+    "district": null,
+    "doc_id": null,
+    "filed": "2026-12-03",
+    "rows": []
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}

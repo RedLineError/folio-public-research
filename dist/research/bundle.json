@@ -1,6 +1,6 @@
 {
   "catalog": {
-    "updated_at": "2026-12-09T05:47:24.496216+00:00",
+    "updated_at": "2026-12-09T21:01:45.350167+00:00",
     "filers": [
       {
         "cik": "0001067983",
@@ -203,7 +203,7 @@
   },
   "investors": {
     "0001067983": {
-      "fetched_at": "2026-12-09T05:47:12.956215+00:00",
+      "fetched_at": "2026-12-09T21:01:06.023009+00:00",
       "meta": {
         "filer": "BERKSHIRE HATHAWAY INC",
         "cik": "0001067983",
@@ -1504,9 +1504,45 @@
   "congress": {
     "2026": {
       "year": 2026,
-      "fetched_at": "2026-12-09T05:47:12.436746+00:00",
+      "fetched_at": "2026-12-09T21:00:49.855541+00:00",
       "source": "U.S. House Clerk",
       "filings": [
+        {
+          "doc_id": "20037975",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Cohen",
+          "first": "Steve",
+          "name": "Hon. Steve Cohen",
+          "district": "TN09",
+          "year": 2026,
+          "filed": "2026-12-08",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf"
+        },
+        {
+          "doc_id": "20037974",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "McGuire",
+          "first": "John J Mr",
+          "name": "Hon. John J Mr McGuire III",
+          "district": "VA05",
+          "year": 2026,
+          "filed": "2026-12-08",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+        },
+        {
+          "doc_id": "20037940",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Salazar",
+          "first": "Maria Elvira",
+          "name": "Hon. Maria Elvira Salazar",
+          "district": "FL27",
+          "year": 2026,
+          "filed": "2026-12-08",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+        },
         {
           "doc_id": "20037987",
           "type": "P",
@@ -1530,6 +1566,18 @@
           "year": 2026,
           "filed": "2026-12-07",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
+        },
+        {
+          "doc_id": "9116425",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Wied",
+          "first": "Tony",
+          "name": "Tony Wied",
+          "district": "WI08",
+          "year": 2026,
+          "filed": "2026-12-04",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf"
         },
         {
           "doc_id": "20037961",
@@ -1566,6 +1614,42 @@
           "year": 2026,
           "filed": "2026-12-04",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
+        },
+        {
+          "doc_id": "9116423",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Rogers",
+          "first": "Harold Dallas",
+          "name": "Hon. Harold Dallas Rogers",
+          "district": "KY05",
+          "year": 2026,
+          "filed": "2026-12-03",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf"
+        },
+        {
+          "doc_id": "9116422",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Rogers",
+          "first": "Harold Dallas",
+          "name": "Hon. Harold Dallas Rogers",
+          "district": "KY05",
+          "year": 2026,
+          "filed": "2026-12-03",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf"
+        },
+        {
+          "doc_id": "9116421",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Rogers",
+          "first": "Harold Dallas",
+          "name": "Hon. Harold Dallas Rogers",
+          "district": "KY05",
+          "year": 2026,
+          "filed": "2026-12-03",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf"
         },
         {
           "doc_id": "20037958",
@@ -1652,6 +1736,18 @@
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
         },
         {
+          "doc_id": "9116426",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Liccardo",
+          "first": "Sam T.",
+          "name": "Hon. Sam T. Liccardo",
+          "district": "CA16",
+          "year": 2026,
+          "filed": "2026-11-30",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf"
+        },
+        {
           "doc_id": "20037919",
           "type": "P",
           "type_name": "Periodic Transaction Report",
@@ -1710,6 +1806,54 @@
           "year": 2026,
           "filed": "2026-11-24",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf"
+        },
+        {
+          "doc_id": "9116430",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Harshbarger",
+          "first": "Diana",
+          "name": "Hon. Diana Harshbarger",
+          "district": "TN01",
+          "year": 2026,
+          "filed": "2026-11-23",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf"
+        },
+        {
+          "doc_id": "9116429",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Harshbarger",
+          "first": "Diana",
+          "name": "Hon. Diana Harshbarger",
+          "district": "TN01",
+          "year": 2026,
+          "filed": "2026-11-23",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf"
+        },
+        {
+          "doc_id": "9116428",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Harshbarger",
+          "first": "Diana",
+          "name": "Hon. Diana Harshbarger",
+          "district": "TN01",
+          "year": 2026,
+          "filed": "2026-11-23",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf"
+        },
+        {
+          "doc_id": "9116427",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Harshbarger",
+          "first": "Diana",
+          "name": "Hon. Diana Harshbarger",
+          "district": "TN01",
+          "year": 2026,
+          "filed": "2026-11-23",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf"
         },
         {
           "doc_id": "20035776",
