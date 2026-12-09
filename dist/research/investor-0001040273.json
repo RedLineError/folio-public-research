@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T20:28:27.775982+00:00",
+  "fetched_at": "2026-12-09T05:47:15.941738+00:00",
   "meta": {
     "filer": "Third Point LLC",
     "cik": "0001040273",
@@ -391,17 +391,17 @@
         "879433829"
       ],
       "issuer_cik": "0001051512",
-      "ticker": "TDSPRV",
+      "ticker": "TDS",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Telephone & Data Systems",
       "tickers": [
-        "TDSPRV"
+        "TDS"
       ],
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "LIBERTY MEDIA CORP DEL",
@@ -1482,7 +1482,7 @@
       "issuer": "TELEPHONE & DATA SYS INC",
       "title": "COM NEW",
       "cusip": "879433829",
-      "ticker": "TDSPRV",
+      "ticker": "TDS",
       "put_call": "",
       "shares_before": 6275000.0,
       "shares_after": 4300000.0,

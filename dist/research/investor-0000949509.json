@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T20:28:35.402251+00:00",
+  "fetched_at": "2026-12-09T05:47:24.488225+00:00",
   "meta": {
     "filer": "OAKTREE CAPITAL MANAGEMENT LP",
     "cik": "0000949509",
@@ -215,17 +215,17 @@
         "879433829"
       ],
       "issuer_cik": "0001051512",
-      "ticker": "TDSPRV",
+      "ticker": "TDS",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Telephone & Data Systems",
       "tickers": [
-        "TDSPRV"
+        "TDS"
       ],
       "classes": [
         "COMMON STOCK"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "VIPER ENERGY INC",
@@ -4536,7 +4536,7 @@
       "issuer": "TELEPHONE AND DATA SYSTEMS INC",
       "title": "COMMON STOCK",
       "cusip": "879433829",
-      "ticker": "TDSPRV",
+      "ticker": "TDS",
       "put_call": "",
       "shares_before": 4292243.0,
       "shares_after": 5282905.0,

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T20:28:35.035122+00:00",
+  "fetched_at": "2026-12-09T05:47:24.173415+00:00",
   "meta": {
     "filer": "AKRE CAPITAL MANAGEMENT LLC",
     "cik": "0001112520",
@@ -118,12 +118,12 @@
         "11271J107"
       ],
       "issuer_cik": "0001406234",
-      "ticker": "BIPH",
+      "ticker": "BRIPF",
       "ticker_source": "name-prefix",
       "ticker_check": true,
       "name": "Brookfield Infrastructure Partners",
       "tickers": [
-        "BIPH"
+        "BRIPF"
       ],
       "classes": [
         "CL A LTD VT SH"
@@ -668,7 +668,7 @@
       "issuer": "BROOKFIELD CORP",
       "title": "CL A LTD VT SH",
       "cusip": "11271J107",
-      "ticker": "BIPH",
+      "ticker": "BRIPF",
       "put_call": "",
       "shares_before": 12119927.0,
       "shares_after": 10502604.0,

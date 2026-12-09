@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T20:28:32.490407+00:00",
+  "fetched_at": "2026-12-09T05:47:21.633012+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -21845,12 +21845,12 @@
         "87807B107"
       ],
       "issuer_cik": "0001232384",
-      "ticker": "TRP",
+      "ticker": "TCANF",
       "ticker_source": "name",
       "ticker_check": true,
       "name": "Tc Energy",
       "tickers": [
-        "TRP"
+        "TCANF"
       ],
       "classes": [
         "COM"
@@ -36434,12 +36434,12 @@
         "11271J107"
       ],
       "issuer_cik": "0001406234",
-      "ticker": "BIPH",
+      "ticker": "BRIPF",
       "ticker_source": "name-prefix",
       "ticker_check": true,
       "name": "Brookfield Infrastructure Partners",
       "tickers": [
-        "BIPH"
+        "BRIPF"
       ],
       "classes": [
         "CL A LTD VT SH"
@@ -59858,17 +59858,17 @@
         "879433829"
       ],
       "issuer_cik": "0001051512",
-      "ticker": "TDSPRV",
+      "ticker": "TDS",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Telephone & Data Systems",
       "tickers": [
-        "TDSPRV"
+        "TDS"
       ],
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "COGENT COMM HOLDINGS INC",
@@ -72579,7 +72579,7 @@
       "issuer_cik": "0000075252",
       "ticker": "ACCH",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Accendra Health",
       "tickers": [
         "ACCH"
@@ -72587,7 +72587,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "IGC PHARMA INC",
@@ -74047,12 +74047,12 @@
         "044103794"
       ],
       "issuer_cik": "0001232582",
-      "ticker": "AHT",
+      "ticker": "AHTR",
       "ticker_source": "name-prefix",
       "ticker_check": true,
       "name": "Ashford Hospitality Trust",
       "tickers": [
-        "AHT"
+        "AHTR"
       ],
       "classes": [
         "COM NEW"
@@ -79601,7 +79601,7 @@
       "issuer": "TC ENERGY CORP",
       "title": "COM",
       "cusip": "87807B107",
-      "ticker": "TRP",
+      "ticker": "TCANF",
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 278510.0,
@@ -80959,7 +80959,7 @@
       "issuer": "BROOKFIELD CORP",
       "title": "CL A LTD VT SH",
       "cusip": "11271J107",
-      "ticker": "BIPH",
+      "ticker": "BRIPF",
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 151745.0,
@@ -84011,7 +84011,7 @@
       "issuer": "TELEPHONE & DATA SYS INC",
       "title": "COM NEW",
       "cusip": "879433829",
-      "ticker": "TDSPRV",
+      "ticker": "TDS",
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 24600.0,
@@ -89233,7 +89233,7 @@
       "issuer": "BARCLAYS BANK PLC",
       "title": "IPATH S&P 500 SH",
       "cusip": "06748M196",
-      "ticker": "ATMP",
+      "ticker": "BWVTF",
       "put_call": "",
       "shares_before": 176903.0,
       "shares_after": 0.0,
@@ -92285,7 +92285,7 @@
       "issuer": "DIGITALBRIDGE GROUP INC",
       "title": "CL A NEW",
       "cusip": "25401T603",
-      "ticker": "DBRIP",
+      "ticker": "DBRHP",
       "put_call": "",
       "shares_before": 34176.0,
       "shares_after": 0.0,
@@ -93041,7 +93041,7 @@
       "issuer": "WALDENCAST PLC",
       "title": "CLASS A ORD SHS",
       "cusip": "G9503X103",
-      "ticker": "MLKWF",
+      "ticker": "MLKMF",
       "put_call": "",
       "shares_before": 162700.0,
       "shares_after": 0.0,
@@ -129595,7 +129595,7 @@
       "issuer": "ASHFORD HOSPITALITY TR INC",
       "title": "COM NEW",
       "cusip": "044103794",
-      "ticker": "AHT",
+      "ticker": "AHTR",
       "put_call": "",
       "shares_before": 54803.0,
       "shares_after": 53503.0,
