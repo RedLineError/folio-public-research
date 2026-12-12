@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-12T11:08:16.453676+00:00",
+  "filing": {
+    "doc_id": "20036867",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Auchincloss",
+    "first": "Jake",
+    "name": "Hon. Jake Auchincloss",
+    "district": "MA04",
+    "year": 2026,
+    "filed": "2026-12-10",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf"
+  },
+  "report": {
+    "name": "Hon. Jake Auchincloss",
+    "status": "Member",
+    "district": "MA04",
+    "doc_id": "20036867",
+    "filed": "2026-12-10",
+    "rows": [
+      {
+        "owner": "SP",
+        "owner_name": "spouse",
+        "type": "S (partial)",
+        "type_name": "partial sale",
+        "date": "2026-11-17",
+        "notified": "2026-11-17",
+        "amount": "$50,001 - $100,000",
+        "status": "New",
+        "account": "Fidelity Brokerage - MG",
+        "ticker": "STT",
+        "asset_type": "ST",
+        "asset": "State Street Corporation Common Stock",
+        "amount_low": 50001,
+        "amount_high": 100000,
+        "description": null,
+        "days_to_disclose": 23,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}
