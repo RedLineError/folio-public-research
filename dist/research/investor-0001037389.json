@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T07:56:05.734530+00:00",
+  "fetched_at": "2026-12-15T05:10:24.915368+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -4675,7 +4675,7 @@
       "issuer_cik": "0000831001",
       "ticker": "C",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "Citigroup",
       "tickers": [
         "C"
@@ -4683,7 +4683,7 @@
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "SALESFORCE INC",
@@ -21845,12 +21845,12 @@
         "87807B107"
       ],
       "issuer_cik": "0001232384",
-      "ticker": "TCANF",
+      "ticker": "TRP",
       "ticker_source": "name",
       "ticker_check": true,
       "name": "Tc Energy",
       "tickers": [
-        "TCANF"
+        "TRP"
       ],
       "classes": [
         "COM"
@@ -36434,12 +36434,12 @@
         "11271J107"
       ],
       "issuer_cik": "0001406234",
-      "ticker": "BRIPF",
+      "ticker": "BIPH",
       "ticker_source": "name-prefix",
       "ticker_check": true,
       "name": "Brookfield Infrastructure Partners",
       "tickers": [
-        "BRIPF"
+        "BIPH"
       ],
       "classes": [
         "CL A LTD VT SH"
@@ -40940,18 +40940,15 @@
       "cusips": [
         "10240L102"
       ],
-      "issuer_cik": "0002002473",
-      "ticker": "BOW",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Bowhead Specialty Holdings",
-      "tickers": [
-        "BOW"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Bowhead Specialty Hldgs",
+      "tickers": [],
       "classes": [
         "COM SHS"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "XEROX HOLDINGS CORP",
@@ -48268,14 +48265,11 @@
       "cusips": [
         "520776105"
       ],
-      "issuer_cik": "0000703604",
-      "ticker": "DSGR",
-      "ticker_source": "name-prefix",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
-      "name": "Distribution Solutions Group",
-      "tickers": [
-        "DSGR"
-      ],
+      "name": "Distribution Solutions Grp I",
+      "tickers": [],
       "classes": [
         "COM"
       ],
@@ -52493,18 +52487,15 @@
       "cusips": [
         "34385P108"
       ],
-      "issuer_cik": "0001162194",
-      "ticker": "LAB",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Standard Biotools",
-      "tickers": [
-        "LAB"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "FIRST TRACKS BIOTHERAPEUTICS",
@@ -58708,18 +58699,15 @@
       "cusips": [
         "09073M104"
       ],
-      "issuer_cik": "0000842023",
-      "ticker": "TECH",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Bio-techne",
-      "tickers": [
-        "TECH"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ANNOVIS BIO INC",
@@ -59024,17 +59012,17 @@
         "45784M108"
       ],
       "issuer_cik": "0002001557",
-      "ticker": "INV",
+      "ticker": "INVVQ",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "Innventure",
       "tickers": [
-        "INV"
+        "INVVQ"
       ],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "PCB BANCORP",
@@ -62654,12 +62642,12 @@
         "G9460G101"
       ],
       "issuer_cik": "0000314808",
-      "ticker": "VAL",
+      "ticker": "VALWF",
       "ticker_source": "name",
       "ticker_check": false,
       "name": "Valaris",
       "tickers": [
-        "VAL"
+        "VALWF"
       ],
       "classes": [
         "CL A"
@@ -66115,14 +66103,11 @@
       "cusips": [
         "G17434104"
       ],
-      "issuer_cik": "0001837429",
-      "ticker": "BNT",
-      "ticker_source": "name-prefix",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
-      "name": "Brookfield Wealth Solutions",
-      "tickers": [
-        "BNT"
-      ],
+      "name": "Brookfield Wealth Sol",
+      "tickers": [],
       "classes": [
         "CL A EXCHANGEAB"
       ],
@@ -67192,18 +67177,15 @@
       "cusips": [
         "09354A100"
       ],
-      "issuer_cik": "0001429764",
-      "ticker": "BLNK",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Blink Charging",
-      "tickers": [
-        "BLNK"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ACTINIUM PHARMACEUTICALS INC",
@@ -71992,17 +71974,17 @@
         "65343E207"
       ],
       "issuer_cik": "0001661059",
-      "ticker": "NXTC",
+      "ticker": "AVRX",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "NextCure",
       "tickers": [
-        "NXTC"
+        "AVRX"
       ],
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "VELOCITY FINL INC",
@@ -78447,18 +78429,15 @@
       "cusips": [
         "26916J205"
       ],
-      "issuer_cik": "0001819438",
-      "ticker": "GWHTQ",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "ESS Tech",
-      "tickers": [
-        "GWHTQ"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Ess Tech",
+      "tickers": [],
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     }
   ],
   "changes": [
@@ -79601,7 +79580,7 @@
       "issuer": "TC ENERGY CORP",
       "title": "COM",
       "cusip": "87807B107",
-      "ticker": "TCANF",
+      "ticker": "TRP",
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 278510.0,
@@ -80959,7 +80938,7 @@
       "issuer": "BROOKFIELD CORP",
       "title": "CL A LTD VT SH",
       "cusip": "11271J107",
-      "ticker": "BRIPF",
+      "ticker": "BIPH",
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 151745.0,
@@ -83885,7 +83864,7 @@
       "issuer": "BIO-TECHNE CORP",
       "title": "COM",
       "cusip": "09073M104",
-      "ticker": "TECH",
+      "ticker": null,
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 12900.0,
@@ -89233,7 +89212,7 @@
       "issuer": "BARCLAYS BANK PLC",
       "title": "IPATH S&P 500 SH",
       "cusip": "06748M196",
-      "ticker": "BWVTF",
+      "ticker": "ATMP",
       "put_call": "",
       "shares_before": 176903.0,
       "shares_after": 0.0,
@@ -91487,7 +91466,7 @@
       "issuer": "ARK 21SHARES BITCOIN ETF",
       "title": "SHS BEN INT",
       "cusip": "040919102",
-      "ticker": "ARKB",
+      "ticker": "TBIT",
       "put_call": "",
       "shares_before": 48055.0,
       "shares_after": 0.0,
@@ -92425,7 +92404,7 @@
       "issuer": "MARINEMAX INC",
       "title": "COM",
       "cusip": "567908108",
-      "ticker": "HZO",
+      "ticker": null,
       "put_call": "",
       "shares_before": 12200.0,
       "shares_after": 0.0,
@@ -104857,7 +104836,7 @@
       "issuer": "BOWHEAD SPECIALTY HLDGS INC",
       "title": "COM SHS",
       "cusip": "10240L102",
-      "ticker": "BOW",
+      "ticker": null,
       "put_call": "",
       "shares_before": 48100.0,
       "shares_after": 117700.0,
@@ -106327,7 +106306,7 @@
       "issuer": "DISTRIBUTION SOLUTIONS GRP I",
       "title": "COM",
       "cusip": "520776105",
-      "ticker": "DSGR",
+      "ticker": null,
       "put_call": "",
       "shares_before": 12400.0,
       "shares_after": 63100.0,
@@ -107223,7 +107202,7 @@
       "issuer": "STANDARD BIOTOOLS INC",
       "title": "COM",
       "cusip": "34385P108",
-      "ticker": "LAB",
+      "ticker": null,
       "put_call": "",
       "shares_before": 992058.0,
       "shares_after": 2043858.0,
@@ -107475,7 +107454,7 @@
       "issuer": "INNVENTURE INC",
       "title": "COM",
       "cusip": "45784M108",
-      "ticker": "INV",
+      "ticker": "INVVQ",
       "put_call": "",
       "shares_before": 265557.0,
       "shares_after": 1594621.0,
@@ -109407,7 +109386,7 @@
       "issuer": "BROOKFIELD WEALTH SOL LTD",
       "title": "CL A EXCHANGEAB",
       "cusip": "G17434104",
-      "ticker": "BNT",
+      "ticker": null,
       "put_call": "",
       "shares_before": 10800.0,
       "shares_after": 12200.0,
@@ -109617,7 +109596,7 @@
       "issuer": "BLINK CHARGING CO",
       "title": "COM",
       "cusip": "09354A100",
-      "ticker": "BLNK",
+      "ticker": null,
       "put_call": "",
       "shares_before": 597584.0,
       "shares_after": 713484.0,
@@ -110737,7 +110716,7 @@
       "issuer": "ESS TECH INC",
       "title": "COM NEW",
       "cusip": "26916J205",
-      "ticker": "GWHTQ",
+      "ticker": null,
       "put_call": "",
       "shares_before": 12700.0,
       "shares_after": 17600.0,
@@ -121531,7 +121510,7 @@
       "issuer": "VALARIS LTD",
       "title": "CL A",
       "cusip": "G9460G101",
-      "ticker": "VAL",
+      "ticker": "VALWF",
       "put_call": "",
       "shares_before": 67400.0,
       "shares_after": 8500.0,
@@ -129119,7 +129098,7 @@
       "issuer": "NEXTCURE INC",
       "title": "COM NEW",
       "cusip": "65343E207",
-      "ticker": "NXTC",
+      "ticker": "AVRX",
       "put_call": "",
       "shares_before": 171202.0,
       "shares_after": 39148.0,

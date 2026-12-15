@@ -1,8 +1,20 @@
 {
   "year": 2026,
-  "fetched_at": "2026-12-14T07:56:00.169432+00:00",
+  "fetched_at": "2026-12-15T05:09:38.950600+00:00",
   "source": "U.S. House Clerk",
   "filings": [
+    {
+      "doc_id": "20037991",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Pelosi",
+      "first": "Nancy",
+      "name": "Hon. Nancy Pelosi",
+      "district": "CA11",
+      "year": 2026,
+      "filed": "2026-12-11",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
+    },
     {
       "doc_id": "9116437",
       "type": "P",

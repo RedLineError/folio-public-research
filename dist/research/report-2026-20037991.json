@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-15T05:09:39.076690+00:00",
+  "filing": {
+    "doc_id": "20037991",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Pelosi",
+    "first": "Nancy",
+    "name": "Hon. Nancy Pelosi",
+    "district": "CA11",
+    "year": 2026,
+    "filed": "2026-12-11",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
+  },
+  "report": {
+    "name": "Hon. Nancy Pelosi",
+    "status": "Member",
+    "district": "CA11",
+    "doc_id": "20037991",
+    "filed": "2026-12-11",
+    "rows": [
+      {
+        "owner": "SP",
+        "owner_name": "spouse",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-11-16",
+        "notified": "2026-11-16",
+        "amount": "$1,000,001 - $5,000,000",
+        "status": "New",
+        "account": null,
+        "description": "Purchase of residential investment condominium.",
+        "ticker": null,
+        "asset_type": "OT",
+        "asset": "1635 Chestnut Street",
+        "amount_low": 1000001,
+        "amount_high": 5000000,
+        "days_to_disclose": 25,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T07:56:01.727906+00:00",
+  "fetched_at": "2026-12-15T05:10:01.781475+00:00",
   "meta": {
     "filer": "ARK Investment Management LLC",
     "cik": "0001697748",
@@ -988,17 +988,17 @@
         "040919102"
       ],
       "issuer_cik": "0001869699",
-      "ticker": "ARKB",
+      "ticker": "TBIT",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "Ark 21Shares Bitcoin ETF",
       "tickers": [
-        "ARKB"
+        "TBIT"
       ],
       "classes": [
         "ETP"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "Absci Corp",
@@ -1095,18 +1095,15 @@
       "cusips": [
         "71535D106"
       ],
-      "issuer_cik": "0001527753",
-      "ticker": "PSNL",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Personalis",
-      "tickers": [
-        "PSNL"
-      ],
+      "tickers": [],
       "classes": [
         "Common Stock"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "Guardant Health Inc",
@@ -6633,7 +6630,7 @@
       "issuer": "ARK 21Shares Bitcoin ETF",
       "title": "ETP",
       "cusip": "040919102",
-      "ticker": "ARKB",
+      "ticker": "TBIT",
       "put_call": "",
       "shares_before": 6454565.0,
       "shares_after": 4895387.0,
@@ -6661,7 +6658,7 @@
       "issuer": "Personalis Inc",
       "title": "Common Stock",
       "cusip": "71535D106",
-      "ticker": "PSNL",
+      "ticker": null,
       "put_call": "",
       "shares_before": 8271339.0,
       "shares_after": 7119390.0,

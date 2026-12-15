@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T07:56:02.669369+00:00",
+  "fetched_at": "2026-12-15T05:10:20.742136+00:00",
   "meta": {
     "filer": "SOROS FUND MANAGEMENT LLC",
     "cik": "0001029160",
@@ -1010,18 +1010,18 @@
       "cusips": [
         "00130H105"
       ],
-      "issuer_cik": "0000874761",
-      "ticker": "AES",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Aes",
+      "issuer_cik": "0001757143",
+      "ticker": "PAIYY",
+      "ticker_source": "name-prefix",
+      "ticker_check": true,
+      "name": "Aesthetic Medical International Holdings Group",
       "tickers": [
-        "AES"
+        "PAIYY"
       ],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ACADIAN ASSET MANAGEMENT INC",
@@ -2333,18 +2333,15 @@
       "cusips": [
         "567908108"
       ],
-      "issuer_cik": "0001057060",
-      "ticker": "HZO",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Marinemax",
-      "tickers": [
-        "HZO"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "GALAXY DIGITAL INC.",
@@ -4289,18 +4286,15 @@
       "cusips": [
         "71535D106"
       ],
-      "issuer_cik": "0001527753",
-      "ticker": "PSNL",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Personalis",
-      "tickers": [
-        "PSNL"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "MORGAN STANLEY",
@@ -6891,7 +6885,7 @@
       "issuer": "AES CORP",
       "title": "COM",
       "cusip": "00130H105",
-      "ticker": "AES",
+      "ticker": "PAIYY",
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 3627986.0,
@@ -7115,7 +7109,7 @@
       "issuer": "MARINEMAX INC",
       "title": "COM",
       "cusip": "567908108",
-      "ticker": "HZO",
+      "ticker": null,
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 438736.0,
@@ -7437,7 +7431,7 @@
       "issuer": "PERSONALIS INC",
       "title": "COM",
       "cusip": "71535D106",
-      "ticker": "PSNL",
+      "ticker": null,
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 250000.0,
@@ -8347,7 +8341,7 @@
       "issuer": "BIO-TECHNE CORP",
       "title": "COM",
       "cusip": "09073M104",
-      "ticker": "TECH",
+      "ticker": null,
       "put_call": "",
       "shares_before": 535400.0,
       "shares_after": 0.0,

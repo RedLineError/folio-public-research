@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T07:56:06.907038+00:00",
+  "fetched_at": "2026-12-15T05:10:51.657684+00:00",
   "meta": {
     "filer": "OAKTREE CAPITAL MANAGEMENT LP",
     "cik": "0000949509",
@@ -2933,18 +2933,15 @@
       "cusips": [
         "09075P204"
       ],
-      "issuer_cik": "0001720893",
-      "ticker": "BTAIQ",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "BioXcel Therapeutics",
-      "tickers": [
-        "BTAIQ"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Bioxcel Therapeutics",
+      "tickers": [],
       "classes": [
         "COMMON STOCK"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "NN INC",
@@ -5222,7 +5219,7 @@
       "issuer": "BIOXCEL THERAPEUTICS INC",
       "title": "COMMON STOCK",
       "cusip": "09075P204",
-      "ticker": "BTAIQ",
+      "ticker": null,
       "put_call": "",
       "shares_before": 241188.0,
       "shares_after": 1380248.0,
