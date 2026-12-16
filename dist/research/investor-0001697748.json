@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T12:26:56.365896+00:00",
+  "fetched_at": "2026-12-16T21:45:15.703279+00:00",
   "meta": {
     "filer": "ARK Investment Management LLC",
     "cik": "0001697748",
@@ -987,14 +987,11 @@
       "cusips": [
         "040919102"
       ],
-      "issuer_cik": "0001869699",
-      "ticker": "TBIT",
-      "ticker_source": "name",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
-      "name": "Ark 21Shares Bitcoin ETF",
-      "tickers": [
-        "TBIT"
-      ],
+      "name": "ARK 21Shares Bitcoin ETF",
+      "tickers": [],
       "classes": [
         "ETP"
       ],
@@ -6630,7 +6627,7 @@
       "issuer": "ARK 21Shares Bitcoin ETF",
       "title": "ETP",
       "cusip": "040919102",
-      "ticker": "TBIT",
+      "ticker": null,
       "put_call": "",
       "shares_before": 6454565.0,
       "shares_after": 4895387.0,

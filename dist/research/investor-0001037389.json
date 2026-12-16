@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T12:27:12.954688+00:00",
+  "fetched_at": "2026-12-16T21:45:20.857843+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -18243,7 +18243,7 @@
       "ticker": "OLED",
       "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "Universal Display Corp \\pa\\",
+      "name": "Universal Display Corp Pa",
       "tickers": [
         "OLED"
       ],
@@ -30541,17 +30541,17 @@
         "359616109"
       ],
       "issuer_cik": "0001680581",
-      "ticker": "FULC",
+      "ticker": "SLTE",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "Fulcrum Therapeutics",
       "tickers": [
-        "FULC"
+        "SLTE"
       ],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "GINKGO BIOWORKS HOLDINGS INC",
@@ -71973,14 +71973,11 @@
       "cusips": [
         "65343E207"
       ],
-      "issuer_cik": "0001661059",
-      "ticker": "AVRX",
-      "ticker_source": "name",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
-      "name": "NextCure",
-      "tickers": [
-        "AVRX"
-      ],
+      "name": "Nextcure",
+      "tickers": [],
       "classes": [
         "COM NEW"
       ],
@@ -91466,7 +91463,7 @@
       "issuer": "ARK 21SHARES BITCOIN ETF",
       "title": "SHS BEN INT",
       "cusip": "040919102",
-      "ticker": "TBIT",
+      "ticker": null,
       "put_call": "",
       "shares_before": 48055.0,
       "shares_after": 0.0,
@@ -94784,7 +94781,7 @@
       "issuer": "REE AUTOMOTIVE LTD",
       "title": "SHS CL A NEW",
       "cusip": "M8287R202",
-      "ticker": "REEAF",
+      "ticker": null,
       "put_call": "",
       "shares_before": 30977.0,
       "shares_after": 0.0,
@@ -102512,7 +102509,7 @@
       "issuer": "FULCRUM THERAPEUTICS INC",
       "title": "COM",
       "cusip": "359616109",
-      "ticker": "FULC",
+      "ticker": "SLTE",
       "put_call": "",
       "shares_before": 1647800.0,
       "shares_after": 2220084.0,
@@ -129098,7 +129095,7 @@
       "issuer": "NEXTCURE INC",
       "title": "COM NEW",
       "cusip": "65343E207",
-      "ticker": "AVRX",
+      "ticker": null,
       "put_call": "",
       "shares_before": 171202.0,
       "shares_after": 39148.0,
