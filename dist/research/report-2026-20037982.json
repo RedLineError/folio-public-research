@@ -1,0 +1,82 @@
+{
+  "fetched_at": "2026-12-16T01:12:56.517710+00:00",
+  "filing": {
+    "doc_id": "20037982",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "DelBene",
+    "first": "Suzan K.",
+    "name": "Hon. Suzan K. DelBene",
+    "district": "WA01",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf"
+  },
+  "report": {
+    "name": "Hon. Suzan K. DelBene",
+    "status": "Member",
+    "district": "WA01",
+    "doc_id": "20037982",
+    "filed": "2026-12-14",
+    "rows": [
+      {
+        "owner": "JT",
+        "owner_name": "joint",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-11-20",
+        "notified": "2026-11-20",
+        "amount": "$15,001 - $50,000",
+        "status": "New",
+        "account": null,
+        "ticker": null,
+        "asset_type": "GS",
+        "asset": "Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1",
+        "amount_low": 15001,
+        "amount_high": 50000,
+        "description": null,
+        "days_to_disclose": 24,
+        "late": false
+      },
+      {
+        "owner": "JT",
+        "owner_name": "joint",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-11-16",
+        "notified": "2026-11-16",
+        "amount": "$250,001 - $500,000",
+        "status": "New",
+        "account": null,
+        "ticker": null,
+        "asset_type": "GS",
+        "asset": "Charlotte NC WTR & SWR Sys Rev BDS Ser. 05.00% Due 07/01/2038",
+        "amount_low": 250001,
+        "amount_high": 500000,
+        "description": null,
+        "days_to_disclose": 28,
+        "late": false
+      },
+      {
+        "owner": "JT",
+        "owner_name": "joint",
+        "type": "S",
+        "type_name": "sale",
+        "date": "2026-11-16",
+        "notified": "2026-11-16",
+        "amount": "$250,001 - $500,000",
+        "status": "New",
+        "account": null,
+        "ticker": null,
+        "asset_type": "GS",
+        "asset": "Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051",
+        "amount_low": 250001,
+        "amount_high": 500000,
+        "description": null,
+        "days_to_disclose": 28,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}

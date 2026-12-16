@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-16T01:12:56.457871+00:00",
+  "filing": {
+    "doc_id": "20038041",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Yakym",
+    "first": "Rudy C.",
+    "name": "Hon. Rudy C. Yakym III",
+    "district": "IN02",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf"
+  },
+  "report": {
+    "name": "Hon. Rudy C. Yakym III",
+    "status": "Member",
+    "district": "IN02",
+    "doc_id": "20038041",
+    "filed": "2026-12-14",
+    "rows": [
+      {
+        "owner": "",
+        "owner_name": "self",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-12-14",
+        "notified": "2026-12-14",
+        "amount": "$15,001 - $50,000",
+        "status": "New",
+        "account": "Schwab (formerly TD Ameritrade)",
+        "ticker": null,
+        "asset_type": "GS",
+        "asset": "Treasury Bill (17-Week, Matures 3/30/2027)",
+        "amount_low": 15001,
+        "amount_high": 50000,
+        "description": null,
+        "days_to_disclose": 0,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}
