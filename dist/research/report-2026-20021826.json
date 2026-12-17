@@ -1,0 +1,82 @@
+{
+  "fetched_at": "2026-12-17T21:15:08.780277+00:00",
+  "filing": {
+    "doc_id": "20021826",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Meng",
+    "first": "Grace",
+    "name": "Hon. Grace Meng",
+    "district": "NY06",
+    "year": 2026,
+    "filed": "2026-12-16",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+  },
+  "report": {
+    "name": "Hon. Grace Meng",
+    "status": "Member",
+    "district": "NY06",
+    "doc_id": "20021826",
+    "filed": "2026-12-16",
+    "rows": [
+      {
+        "owner": "DC",
+        "owner_name": "dependent child",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-11-20",
+        "notified": "2026-11-20",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": "ETrade - Custodian UTMA/UGMA",
+        "ticker": "GOOGL",
+        "asset_type": "ST",
+        "asset": "Alphabet Inc. - Class A Common Stock",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "description": null,
+        "days_to_disclose": 26,
+        "late": false
+      },
+      {
+        "owner": "JT",
+        "owner_name": "joint",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-11-20",
+        "notified": "2026-11-20",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": "ETrade - Joint",
+        "ticker": "GOOGL",
+        "asset_type": "ST",
+        "asset": "Alphabet Inc. - Class A Common Stock",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "description": null,
+        "days_to_disclose": 26,
+        "late": false
+      },
+      {
+        "owner": "SP",
+        "owner_name": "spouse",
+        "type": "S",
+        "type_name": "sale",
+        "date": "2026-11-16",
+        "notified": "2026-11-16",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": "Etrade Brokerage",
+        "description": "Joint custody account for DC over 18 Etrade Brokerage (Owner: SP)",
+        "ticker": "LHX",
+        "asset_type": "ST",
+        "asset": "L3Harris Technologies, Inc. Common Stock",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "days_to_disclose": 30,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}

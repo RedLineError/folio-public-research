@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-17T21:15:08.711267+00:00",
+  "filing": {
+    "doc_id": "20037968",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Messmer",
+    "first": "Mark",
+    "name": "Hon. Mark Messmer",
+    "district": "IN08",
+    "year": 2026,
+    "filed": "2026-12-16",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"
+  },
+  "report": {
+    "name": "Hon. Mark Messmer",
+    "status": "Member",
+    "district": "IN08",
+    "doc_id": "20037968",
+    "filed": "2026-12-16",
+    "rows": [
+      {
+        "owner": "",
+        "owner_name": "self",
+        "type": "S",
+        "type_name": "sale",
+        "date": "2026-11-20",
+        "notified": "2026-11-20",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": "D.A. Davidson account",
+        "ticker": "SVBT",
+        "asset_type": "ST",
+        "asset": "SVB&T CORP",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "description": null,
+        "days_to_disclose": 26,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}

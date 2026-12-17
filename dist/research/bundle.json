@@ -1,6 +1,6 @@
 {
   "catalog": {
-    "updated_at": "2026-12-17T16:37:21.633036+00:00",
+    "updated_at": "2026-12-17T21:15:19.451341+00:00",
     "filers": [
       {
         "cik": "0001067983",
@@ -203,7 +203,7 @@
   },
   "investors": {
     "0001067983": {
-      "fetched_at": "2026-12-17T16:36:40.926925+00:00",
+      "fetched_at": "2026-12-17T21:15:09.339749+00:00",
       "meta": {
         "filer": "BERKSHIRE HATHAWAY INC",
         "cik": "0001067983",
@@ -1504,9 +1504,45 @@
   "congress": {
     "2026": {
       "year": 2026,
-      "fetched_at": "2026-12-17T16:36:19.391737+00:00",
+      "fetched_at": "2026-12-17T21:15:08.432526+00:00",
       "source": "U.S. House Clerk",
       "filings": [
+        {
+          "doc_id": "20038024",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Peters",
+          "first": "Scott H.",
+          "name": "Hon. Scott H. Peters",
+          "district": "CA50",
+          "year": 2026,
+          "filed": "2026-12-16",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
+        },
+        {
+          "doc_id": "20037968",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Messmer",
+          "first": "Mark",
+          "name": "Hon. Mark Messmer",
+          "district": "IN08",
+          "year": 2026,
+          "filed": "2026-12-16",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"
+        },
+        {
+          "doc_id": "20021826",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Meng",
+          "first": "Grace",
+          "name": "Hon. Grace Meng",
+          "district": "NY06",
+          "year": 2026,
+          "filed": "2026-12-16",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+        },
         {
           "doc_id": "20038054",
           "type": "P",
