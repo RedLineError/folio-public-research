@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-17T02:26:20.895979+00:00",
+  "filing": {
+    "doc_id": "20038054",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Timmons",
+    "first": "William R.",
+    "name": "Hon. William R. Timmons IV",
+    "district": "SC04",
+    "year": 2026,
+    "filed": "2026-12-15",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf"
+  },
+  "report": {
+    "name": "Hon. William R. Timmons IV",
+    "status": "Member",
+    "district": "SC04",
+    "doc_id": "20038054",
+    "filed": "2026-12-15",
+    "rows": [
+      {
+        "owner": "",
+        "owner_name": "self",
+        "type": "S",
+        "type_name": "sale",
+        "date": "2026-11-17",
+        "notified": "2026-11-19",
+        "amount": "$50,001 - $100,000",
+        "status": "New",
+        "account": "SCH Invest",
+        "ticker": "SPCX",
+        "asset_type": "ST",
+        "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+        "amount_low": 50001,
+        "amount_high": 100000,
+        "description": null,
+        "days_to_disclose": 28,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}
