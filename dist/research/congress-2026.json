@@ -1,8 +1,32 @@
 {
   "year": 2026,
-  "fetched_at": "2026-12-18T13:53:49.871561+00:00",
+  "fetched_at": "2026-12-18T18:55:40.284553+00:00",
   "source": "U.S. House Clerk",
   "filings": [
+    {
+      "doc_id": "20038047",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Kean",
+      "first": "Thomas H.",
+      "name": "Hon. Thomas H. Kean Jr",
+      "district": "NJ07",
+      "year": 2026,
+      "filed": "2026-12-17",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "doc_id": "20038013",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Cohen",
+      "first": "Steve",
+      "name": "Hon. Steve Cohen",
+      "district": "TN09",
+      "year": 2026,
+      "filed": "2026-12-17",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf"
+    },
     {
       "doc_id": "20038024",
       "type": "P",

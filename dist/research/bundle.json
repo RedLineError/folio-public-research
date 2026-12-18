@@ -1,6 +1,6 @@
 {
   "catalog": {
-    "updated_at": "2026-12-18T13:54:01.567720+00:00",
+    "updated_at": "2026-12-18T18:56:40.905910+00:00",
     "filers": [
       {
         "cik": "0001067983",
@@ -203,7 +203,7 @@
   },
   "investors": {
     "0001067983": {
-      "fetched_at": "2026-12-18T13:53:50.498405+00:00",
+      "fetched_at": "2026-12-18T18:55:59.496677+00:00",
       "meta": {
         "filer": "BERKSHIRE HATHAWAY INC",
         "cik": "0001067983",
@@ -1504,9 +1504,33 @@
   "congress": {
     "2026": {
       "year": 2026,
-      "fetched_at": "2026-12-18T13:53:49.871561+00:00",
+      "fetched_at": "2026-12-18T18:55:40.284553+00:00",
       "source": "U.S. House Clerk",
       "filings": [
+        {
+          "doc_id": "20038047",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Kean",
+          "first": "Thomas H.",
+          "name": "Hon. Thomas H. Kean Jr",
+          "district": "NJ07",
+          "year": 2026,
+          "filed": "2026-12-17",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+        },
+        {
+          "doc_id": "20038013",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Cohen",
+          "first": "Steve",
+          "name": "Hon. Steve Cohen",
+          "district": "TN09",
+          "year": 2026,
+          "filed": "2026-12-17",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf"
+        },
         {
           "doc_id": "20038024",
           "type": "P",
