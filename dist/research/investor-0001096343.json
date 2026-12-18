@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T18:56:34.056676+00:00",
+  "fetched_at": "2026-12-18T22:48:47.246843+00:00",
   "meta": {
     "filer": "MARKEL GROUP INC.",
     "cik": "0001096343",
@@ -3317,18 +3317,18 @@
       "cusips": [
         "871829107"
       ],
-      "issuer_cik": "0000096021",
+      "issuer_cik": "0002134688",
       "ticker": "SYY",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Sysco",
+      "ticker_source": "name-prefix",
+      "ticker_check": true,
+      "name": "Sysco Holdings",
       "tickers": [
         "SYY"
       ],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ZEBRA TECHNOLOGIES CORPORATI",

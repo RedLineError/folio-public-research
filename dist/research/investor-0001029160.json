@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T18:56:18.338134+00:00",
+  "fetched_at": "2026-12-18T22:48:43.435923+00:00",
   "meta": {
     "filer": "SOROS FUND MANAGEMENT LLC",
     "cik": "0001029160",
@@ -1447,18 +1447,18 @@
       "cusips": [
         "871829107"
       ],
-      "issuer_cik": "0000096021",
+      "issuer_cik": "0002134688",
       "ticker": "SYY",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Sysco",
+      "ticker_source": "name-prefix",
+      "ticker_check": true,
+      "name": "Sysco Holdings",
       "tickers": [
         "SYY"
       ],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "JPMORGAN CHASE & CO",

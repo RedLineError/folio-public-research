@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T18:56:05.155952+00:00",
+  "fetched_at": "2026-12-18T22:48:42.286372+00:00",
   "meta": {
     "filer": "Bridgewater Associates, LP",
     "cik": "0001350694",
@@ -10338,18 +10338,18 @@
       "cusips": [
         "871829107"
       ],
-      "issuer_cik": "0000096021",
+      "issuer_cik": "0002134688",
       "ticker": "SYY",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Sysco",
+      "ticker_source": "name-prefix",
+      "ticker_check": true,
+      "name": "Sysco Holdings",
       "tickers": [
         "SYY"
       ],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ALBEMARLE CORP",
@@ -17745,18 +17745,15 @@
       "cusips": [
         "012348108"
       ],
-      "issuer_cik": "0000819793",
-      "ticker": "AIN",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Albany International",
-      "tickers": [
-        "AIN"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Albany Intl",
+      "tickers": [],
       "classes": [
         "CL A"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "NORTHERN OIL & GAS INC",
@@ -26878,7 +26875,7 @@
       "issuer": "ALBANY INTL CORP",
       "title": "CL A",
       "cusip": "012348108",
-      "ticker": "AIN",
+      "ticker": null,
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 50903.0,
