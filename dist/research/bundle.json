@@ -1,6 +1,6 @@
 {
   "catalog": {
-    "updated_at": "2026-12-21T18:58:29.116629+00:00",
+    "updated_at": "2026-12-22T01:27:32.222989+00:00",
     "filers": [
       {
         "cik": "0001067983",
@@ -203,7 +203,7 @@
   },
   "investors": {
     "0001067983": {
-      "fetched_at": "2026-12-21T18:58:22.321378+00:00",
+      "fetched_at": "2026-12-22T01:26:44.621255+00:00",
       "meta": {
         "filer": "BERKSHIRE HATHAWAY INC",
         "cik": "0001067983",
@@ -1504,9 +1504,33 @@
   "congress": {
     "2026": {
       "year": 2026,
-      "fetched_at": "2026-12-21T18:58:21.514989+00:00",
+      "fetched_at": "2026-12-22T01:26:29.157211+00:00",
       "source": "U.S. House Clerk",
       "filings": [
+        {
+          "doc_id": "20038037",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Newhouse",
+          "first": "Dan",
+          "name": "Hon. Dan Newhouse",
+          "district": "WA04",
+          "year": 2026,
+          "filed": "2026-12-18",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+        },
+        {
+          "doc_id": "20036884",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "James",
+          "first": "John",
+          "name": "Hon. John James",
+          "district": "MI10",
+          "year": 2026,
+          "filed": "2026-12-18",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf"
+        },
         {
           "doc_id": "20038047",
           "type": "P",
@@ -1530,6 +1554,18 @@
           "year": 2026,
           "filed": "2026-12-17",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf"
+        },
+        {
+          "doc_id": "9116452",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Kustoff",
+          "first": "David",
+          "name": "Hon. David Kustoff",
+          "district": "TN08",
+          "year": 2026,
+          "filed": "2026-12-16",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf"
         },
         {
           "doc_id": "20038024",
@@ -1602,6 +1638,54 @@
           "year": 2026,
           "filed": "2026-12-15",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf"
+        },
+        {
+          "doc_id": "9116449",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Malliotakis",
+          "first": "Nicole",
+          "name": "Hon. Nicole Malliotakis",
+          "district": "NY11",
+          "year": 2026,
+          "filed": "2026-12-14",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf"
+        },
+        {
+          "doc_id": "9116448",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Harshbarger",
+          "first": "Diana",
+          "name": "Hon. Diana Harshbarger",
+          "district": "TN01",
+          "year": 2026,
+          "filed": "2026-12-14",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf"
+        },
+        {
+          "doc_id": "9116447",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Harshbarger",
+          "first": "Diana",
+          "name": "Hon. Diana Harshbarger",
+          "district": "TN01",
+          "year": 2026,
+          "filed": "2026-12-14",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf"
+        },
+        {
+          "doc_id": "9116446",
+          "type": "P",
+          "type_name": "Periodic Transaction Report",
+          "last": "Harshbarger",
+          "first": "Diana",
+          "name": "Hon. Diana Harshbarger",
+          "district": "TN01",
+          "year": 2026,
+          "filed": "2026-12-14",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf"
         },
         {
           "doc_id": "20038041",

@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-22T01:26:29.386487+00:00",
+  "filing": {
+    "doc_id": "20036884",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "James",
+    "first": "John",
+    "name": "Hon. John James",
+    "district": "MI10",
+    "year": 2026,
+    "filed": "2026-12-18",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf"
+  },
+  "report": {
+    "name": "Hon. John James",
+    "status": "Member",
+    "district": "MI10",
+    "doc_id": "20036884",
+    "filed": "2026-12-18",
+    "rows": [
+      {
+        "owner": "SP",
+        "owner_name": "spouse",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-11-19",
+        "notified": "2026-11-19",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": null,
+        "ticker": "ANT",
+        "asset_type": "ST",
+        "asset": "Anthropic, PBC - Class A Common Stock",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "description": null,
+        "days_to_disclose": 29,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T18:58:27.322078+00:00",
+  "fetched_at": "2026-12-22T01:27:11.217440+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -70647,18 +70647,15 @@
       "cusips": [
         "75340L104"
       ],
-      "issuer_cik": "0001380106",
-      "ticker": "RPID",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Rapid Micro Biosystems",
-      "tickers": [
-        "RPID"
-      ],
+      "tickers": [],
       "classes": [
         "CLASS A COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "DIVERSIFIED HEALTHCARE TR",
@@ -109646,7 +109643,7 @@
       "issuer": "RAPID MICRO BIOSYSTEMS INC",
       "title": "CLASS A COM",
       "cusip": "75340L104",
-      "ticker": "RPID",
+      "ticker": null,
       "put_call": "",
       "shares_before": 212101.0,
       "shares_after": 239987.0,
