@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T17:18:21.856698+00:00",
+  "fetched_at": "2026-12-23T22:58:03.651784+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -18243,7 +18243,7 @@
       "ticker": "OLED",
       "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "Universal Display Corp Pa",
+      "name": "Universal Display Corp \\pa\\",
       "tickers": [
         "OLED"
       ],
@@ -30540,14 +30540,11 @@
       "cusips": [
         "359616109"
       ],
-      "issuer_cik": "0001680581",
-      "ticker": "SLTE",
-      "ticker_source": "name",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
       "name": "Fulcrum Therapeutics",
-      "tickers": [
-        "SLTE"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
@@ -54980,18 +54977,15 @@
       "cusips": [
         "10170A100"
       ],
-      "issuer_cik": "0001782303",
-      "ticker": "BOLD",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Boundless Bio",
-      "tickers": [
-        "BOLD"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ECB BANCORP INC",
@@ -102503,7 +102497,7 @@
       "issuer": "FULCRUM THERAPEUTICS INC",
       "title": "COM",
       "cusip": "359616109",
-      "ticker": "SLTE",
+      "ticker": null,
       "put_call": "",
       "shares_before": 1647800.0,
       "shares_after": 2220084.0,
@@ -107753,7 +107747,7 @@
       "issuer": "BOUNDLESS BIO INC",
       "title": "COM",
       "cusip": "10170A100",
-      "ticker": "BOLD",
+      "ticker": null,
       "put_call": "",
       "shares_before": 471570.0,
       "shares_after": 493500.0,
