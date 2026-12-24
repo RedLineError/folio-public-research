@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-24T17:46:04.330327+00:00",
+  "filing": {
+    "doc_id": "20038106",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Evans",
+    "first": "Dwight",
+    "name": "Hon. Dwight Evans",
+    "district": "PA03",
+    "year": 2026,
+    "filed": "2026-12-23",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+  },
+  "report": {
+    "name": "Hon. Dwight Evans",
+    "status": "Member",
+    "district": "PA03",
+    "doc_id": "20038106",
+    "filed": "2026-12-23",
+    "rows": [
+      {
+        "owner": "",
+        "owner_name": "self",
+        "type": "S",
+        "type_name": "sale",
+        "date": "2026-12-11",
+        "notified": "2026-12-14",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": "CETERA",
+        "ticker": "NVDA",
+        "asset_type": "ST",
+        "asset": "NVIDIA Corporation - Common Stock",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "description": null,
+        "days_to_disclose": 12,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}
