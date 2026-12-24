@@ -1,0 +1,63 @@
+{
+  "fetched_at": "2026-12-24T03:16:08.646195+00:00",
+  "filing": {
+    "doc_id": "20037998",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Donalds",
+    "first": "Byron",
+    "name": "Hon. Byron Donalds",
+    "district": "FL19",
+    "year": 2026,
+    "filed": "2026-12-22",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf"
+  },
+  "report": {
+    "name": "Hon. Byron Donalds",
+    "status": "Member",
+    "district": "FL19",
+    "doc_id": "20037998",
+    "filed": "2026-12-22",
+    "rows": [
+      {
+        "owner": "",
+        "owner_name": "self",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-11-10",
+        "notified": "2026-12-01",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": "Moran Wealth IRA",
+        "ticker": "DXCM",
+        "asset_type": "ST",
+        "asset": "DexCom, Inc. - Common Stock",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "description": null,
+        "days_to_disclose": 42,
+        "late": false
+      },
+      {
+        "owner": "SP",
+        "owner_name": "spouse",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-11-10",
+        "notified": "2026-12-01",
+        "amount": "$1,001 - $15,000",
+        "status": "New",
+        "account": "Moran Wealth IRA",
+        "ticker": "DXCM",
+        "asset_type": "ST",
+        "asset": "DexCom, Inc. - Common Stock",
+        "amount_low": 1001,
+        "amount_high": 15000,
+        "description": null,
+        "days_to_disclose": 42,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}

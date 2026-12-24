@@ -1,8 +1,44 @@
 {
   "year": 2026,
-  "fetched_at": "2026-12-23T22:57:56.012609+00:00",
+  "fetched_at": "2026-12-24T03:16:08.450040+00:00",
   "source": "U.S. House Clerk",
   "filings": [
+    {
+      "doc_id": "20038076",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Hern",
+      "first": "Kevin",
+      "name": "Hon. Kevin Hern",
+      "district": "OK01",
+      "year": 2026,
+      "filed": "2026-12-22",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
+    {
+      "doc_id": "20037998",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Donalds",
+      "first": "Byron",
+      "name": "Hon. Byron Donalds",
+      "district": "FL19",
+      "year": 2026,
+      "filed": "2026-12-22",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf"
+    },
+    {
+      "doc_id": "20035402",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "McBath",
+      "first": "Lucia Kay Ms",
+      "name": "Hon. Lucia Kay Ms McBath",
+      "district": "GA07",
+      "year": 2026,
+      "filed": "2026-12-22",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
     {
       "doc_id": "20037985",
       "type": "P",
