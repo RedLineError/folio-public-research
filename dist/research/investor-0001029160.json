@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T17:50:29.257149+00:00",
+  "fetched_at": "2026-12-29T01:55:51.341571+00:00",
   "meta": {
     "filer": "SOROS FUND MANAGEMENT LLC",
     "cik": "0001029160",
@@ -1393,18 +1393,15 @@
       "cusips": [
         "68622V106"
       ],
-      "issuer_cik": "0001821825",
-      "ticker": "OGN",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Organon &",
-      "tickers": [
-        "OGN"
-      ],
+      "tickers": [],
       "classes": [
         "COMMON STOCK"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ITRON INC",
@@ -6464,7 +6461,7 @@
       "issuer_cik": "0001970622",
       "ticker": "USAR",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "USA Rare Earth",
       "tickers": [
         "USAR"
@@ -6472,7 +6469,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "BLUE OWL CAPITAL INC",
@@ -6941,7 +6938,7 @@
       "issuer": "ORGANON & CO",
       "title": "COMMON STOCK",
       "cusip": "68622V106",
-      "ticker": "OGN",
+      "ticker": null,
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 2953681.0,

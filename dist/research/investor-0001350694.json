@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T17:50:27.577044+00:00",
+  "fetched_at": "2026-12-29T01:55:37.104395+00:00",
   "meta": {
     "filer": "Bridgewater Associates, LP",
     "cik": "0001350694",
@@ -16059,7 +16059,7 @@
       "issuer_cik": "0001970622",
       "ticker": "USAR",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "USA Rare Earth",
       "tickers": [
         "USAR"
@@ -16067,7 +16067,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "LENNAR CORP",
@@ -29255,7 +29255,7 @@
       "issuer": "IRIDIUM COMMUNICATIONS INC",
       "title": "COM",
       "cusip": "46269C102",
-      "ticker": "IRDM",
+      "ticker": null,
       "put_call": "",
       "shares_before": 43538.0,
       "shares_after": 0.0,

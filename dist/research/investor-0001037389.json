@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T17:50:33.918675+00:00",
+  "fetched_at": "2026-12-29T01:55:57.516250+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -11234,7 +11234,7 @@
       "issuer_cik": "0001970622",
       "ticker": "USAR",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "USA Rare Earth",
       "tickers": [
         "USAR"
@@ -11242,7 +11242,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "TRIMBLE INC",
@@ -22378,18 +22378,15 @@
       "cusips": [
         "46269C102"
       ],
-      "issuer_cik": "0001418819",
-      "ticker": "IRDM",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Iridium Communications",
-      "tickers": [
-        "IRDM"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "ZURN ELKAY WATER SOLNS CORP",
@@ -56957,7 +56954,7 @@
       "ticker": "LFCR",
       "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "Lifecore Biomedical, Inc. \\de\\",
+      "name": "Lifecore Biomedical, Inc. De",
       "tickers": [
         "LFCR"
       ],
@@ -70221,18 +70218,15 @@
       "cusips": [
         "054754858"
       ],
-      "issuer_cik": "0001385818",
-      "ticker": "AYTU",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Aytu Biopharma",
-      "tickers": [
-        "AYTU"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "STRAN & COMPANY INC",
@@ -72384,7 +72378,7 @@
       "issuer_cik": "0001574235",
       "ticker": "PULM",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "Pulmatrix",
       "tickers": [
         "PULM"
@@ -72392,7 +72386,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "CODEXIS INC",
@@ -109889,7 +109883,7 @@
       "issuer": "AYTU BIOPHARMA INC",
       "title": "COM",
       "cusip": "054754858",
-      "ticker": "AYTU",
+      "ticker": null,
       "put_call": "",
       "shares_before": 104823.0,
       "shares_after": 121623.0,
@@ -114915,7 +114909,7 @@
       "issuer": "IRIDIUM COMMUNICATIONS INC",
       "title": "COM",
       "cusip": "46269C102",
-      "ticker": "IRDM",
+      "ticker": null,
       "put_call": "",
       "shares_before": 609799.0,
       "shares_after": 319299.0,
