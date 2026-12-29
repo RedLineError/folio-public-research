@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T18:02:38.914346+00:00",
+  "fetched_at": "2026-12-29T23:39:53.571110+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -63782,7 +63782,7 @@
       "ticker": "AMRN",
       "ticker_source": "name-prefix",
       "ticker_check": true,
-      "name": "Amarin Corp Plcuk",
+      "name": "Amarin Corp Plc\\uk",
       "tickers": [
         "AMRN"
       ],
@@ -65002,7 +65002,7 @@
       "issuer_cik": "0001785530",
       "ticker": "HOWL",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "Werewolf Therapeutics",
       "tickers": [
         "HOWL"
@@ -65010,7 +65010,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "NETWORK-1 TECHNOLOGIES INC",
