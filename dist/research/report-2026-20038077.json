@@ -1,0 +1,63 @@
+{
+  "fetched_at": "2026-12-29T18:02:31.204262+00:00",
+  "filing": {
+    "doc_id": "20038077",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "DelBene",
+    "first": "Suzan K.",
+    "name": "Hon. Suzan K. DelBene",
+    "district": "WA01",
+    "year": 2026,
+    "filed": "2026-12-28",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf"
+  },
+  "report": {
+    "name": "Hon. Suzan K. DelBene",
+    "status": "Member",
+    "district": "WA01",
+    "doc_id": "20038077",
+    "filed": "2026-12-28",
+    "rows": [
+      {
+        "owner": "JT",
+        "owner_name": "joint",
+        "type": "S",
+        "type_name": "sale",
+        "date": "2026-12-14",
+        "notified": "2026-12-14",
+        "amount": "$250,001 - $500,000",
+        "status": "New",
+        "account": null,
+        "ticker": null,
+        "asset_type": "GS",
+        "asset": "Black Belt Energy Gas Dist Ala Gas 5.00% Due Oct 1, 2033",
+        "amount_low": 250001,
+        "amount_high": 500000,
+        "description": null,
+        "days_to_disclose": 14,
+        "late": false
+      },
+      {
+        "owner": "JT",
+        "owner_name": "joint",
+        "type": "P",
+        "type_name": "purchase",
+        "date": "2026-12-14",
+        "notified": "2026-12-14",
+        "amount": "$250,001 - $500,000",
+        "status": "New",
+        "account": null,
+        "ticker": null,
+        "asset_type": "GS",
+        "asset": "Texas Mun Gas Acquisition & Supply 5.00% 01/01/2055 Gas Supply REV BDS Ser. 2024",
+        "amount_low": 250001,
+        "amount_high": 500000,
+        "description": null,
+        "days_to_disclose": 14,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}
