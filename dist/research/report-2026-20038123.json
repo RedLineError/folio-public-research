@@ -1,0 +1,44 @@
+{
+  "fetched_at": "2026-12-31T18:47:16.813301+00:00",
+  "filing": {
+    "doc_id": "20038123",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Messmer",
+    "first": "Mark",
+    "name": "Hon. Mark Messmer",
+    "district": "IN08",
+    "year": 2026,
+    "filed": "2026-12-30",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf"
+  },
+  "report": {
+    "name": "Hon. Mark Messmer",
+    "status": "Member",
+    "district": "IN08",
+    "doc_id": "20038123",
+    "filed": "2026-12-30",
+    "rows": [
+      {
+        "owner": "",
+        "owner_name": "self",
+        "type": "E",
+        "type_name": "exchange",
+        "date": "2026-12-15",
+        "notified": "2026-12-15",
+        "amount": "$500,001 - $1,000,000",
+        "status": "New",
+        "account": null,
+        "description": "Loan by filer (Rep. Messmer) to Messmer Mechanical, Inc. (Jasper, IN), a family-owned Indiana corporation, evidenced by an unsecured promissory note dated December 2026, in the principal amount of $550,000, bearing interest at 4.0% per annum, payable in 144 equal monthly installments of $4,815.41 beginning January 1, 2027, and maturing December 1, 2038. Note is non-transferable without consent of both parties.",
+        "ticker": null,
+        "asset_type": "CS",
+        "asset": "2026 Promissory Note",
+        "amount_low": 500001,
+        "amount_high": 1000000,
+        "days_to_disclose": 15,
+        "late": false
+      }
+    ]
+  },
+  "parse_warning": "Machine-extracted rows. Verify dates, amounts and completeness against the linked PDF."
+}

@@ -1,8 +1,20 @@
 {
   "year": 2026,
-  "fetched_at": "2026-12-31T10:57:16.352249+00:00",
+  "fetched_at": "2026-12-31T18:47:16.637000+00:00",
   "source": "U.S. House Clerk",
   "filings": [
+    {
+      "doc_id": "20038123",
+      "type": "P",
+      "type_name": "Periodic Transaction Report",
+      "last": "Messmer",
+      "first": "Mark",
+      "name": "Hon. Mark Messmer",
+      "district": "IN08",
+      "year": 2026,
+      "filed": "2026-12-30",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf"
+    },
     {
       "doc_id": "20038113",
       "type": "P",
