@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T21:25:17.321622+00:00",
+  "fetched_at": "2026-12-31T02:43:19.882282+00:00",
   "meta": {
     "filer": "Bridgewater Associates, LP",
     "cik": "0001350694",
@@ -16059,7 +16059,7 @@
       "issuer_cik": "0001970622",
       "ticker": "USAR",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "USA Rare Earth",
       "tickers": [
         "USAR"
@@ -16067,7 +16067,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "LENNAR CORP",

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T21:25:21.089052+00:00",
+  "fetched_at": "2026-12-31T02:43:26.644541+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -11234,7 +11234,7 @@
       "issuer_cik": "0001970622",
       "ticker": "USAR",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "USA Rare Earth",
       "tickers": [
         "USAR"
@@ -11242,7 +11242,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "TRIMBLE INC",
@@ -57029,17 +57029,17 @@
         "M20598104"
       ],
       "issuer_cik": "0001504379",
-      "ticker": "CSTE",
+      "ticker": "CSTEQ",
       "ticker_source": "name",
-      "ticker_check": false,
+      "ticker_check": true,
       "name": "Caesarstone",
       "tickers": [
-        "CSTE"
+        "CSTEQ"
       ],
       "classes": [
         "ORD SHS"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "CANTON STRATEGIC HOLDINGS IN",
@@ -65000,12 +65000,12 @@
         "95075A107"
       ],
       "issuer_cik": "0001785530",
-      "ticker": "HOWL",
+      "ticker": "AMBX",
       "ticker_source": "name",
       "ticker_check": true,
       "name": "Werewolf Therapeutics",
       "tickers": [
-        "HOWL"
+        "AMBX"
       ],
       "classes": [
         "COM"
@@ -72376,12 +72376,12 @@
         "74584P301"
       ],
       "issuer_cik": "0001574235",
-      "ticker": "PULM",
+      "ticker": "MTXL",
       "ticker_source": "name",
       "ticker_check": true,
       "name": "Pulmatrix",
       "tickers": [
-        "PULM"
+        "MTXL"
       ],
       "classes": [
         "COM"
@@ -93769,7 +93769,7 @@
       "issuer": "BRAGG GAMING GROUP INC",
       "title": "COM NEW",
       "cusip": "104833306",
-      "ticker": "BRAG",
+      "ticker": "BRGGF",
       "put_call": "",
       "shares_before": 50800.0,
       "shares_after": 0.0,
@@ -94315,7 +94315,7 @@
       "issuer": "SINGULARITY FUTURE TECH LTD",
       "title": "COM SHS",
       "cusip": "82935V307",
-      "ticker": "SGLY",
+      "ticker": null,
       "put_call": "",
       "shares_before": 72950.0,
       "shares_after": 0.0,
@@ -94329,7 +94329,7 @@
       "issuer": "LIVEWIRE GROUP INC",
       "title": "COM",
       "cusip": "53838J105",
-      "ticker": "LVWR",
+      "ticker": "LVWRQ",
       "put_call": "",
       "shares_before": 19197.0,
       "shares_after": 0.0,
@@ -126613,7 +126613,7 @@
       "issuer": "CAESARSTONE LTD",
       "title": "ORD SHS",
       "cusip": "M20598104",
-      "ticker": "CSTE",
+      "ticker": "CSTEQ",
       "put_call": "",
       "shares_before": 414022.0,
       "shares_after": 369657.0,
@@ -128167,7 +128167,7 @@
       "issuer": "WEREWOLF THERAPEUTICS INC",
       "title": "COM",
       "cusip": "95075A107",
-      "ticker": "HOWL",
+      "ticker": "AMBX",
       "put_call": "",
       "shares_before": 674632.0,
       "shares_after": 550935.0,
@@ -129399,7 +129399,7 @@
       "issuer": "PULMATRIX INC",
       "title": "COM",
       "cusip": "74584P301",
-      "ticker": "PULM",
+      "ticker": "MTXL",
       "put_call": "",
       "shares_before": 122698.0,
       "shares_after": 120220.0,
