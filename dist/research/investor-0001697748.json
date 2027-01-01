@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:19.213556+00:00",
+  "fetched_at": "2027-01-01T00:37:15.555031+00:00",
   "meta": {
     "filer": "ARK Investment Management LLC",
     "cik": "0001697748",
@@ -504,7 +504,7 @@
       "issuer_cik": "0001512673",
       "ticker": "XYZ",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Block",
       "tickers": [
         "XYZ"
@@ -512,7 +512,7 @@
       "classes": [
         "Common Stock"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "Beam Therapeutics Inc",
@@ -2441,7 +2441,7 @@
       "issuer_cik": "0001969302",
       "ticker": "PONY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Pony AI",
       "tickers": [
         "PONY"
@@ -2449,7 +2449,7 @@
       "classes": [
         "ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "Baidu Inc",
@@ -2468,7 +2468,7 @@
       "issuer_cik": "0001329099",
       "ticker": "BIDU",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Baidu",
       "tickers": [
         "BIDU"
@@ -2476,7 +2476,7 @@
       "classes": [
         "ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "Oklo Inc",
@@ -3434,7 +3434,7 @@
       "issuer_cik": "0001003935",
       "ticker": "NICE",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Nice",
       "tickers": [
         "NICE"
@@ -3442,7 +3442,7 @@
       "classes": [
         "ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SimilarWeb Ltd",
@@ -4022,7 +4022,7 @@
       "issuer_cik": "0001505065",
       "ticker": "BWAY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Brainsway",
       "tickers": [
         "BWAY"
@@ -4030,7 +4030,7 @@
       "classes": [
         "ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "Nexxen International Ltd",
@@ -4546,7 +4546,7 @@
       "issuer_cik": "0001577552",
       "ticker": "BABA",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Alibaba Group Holding",
       "tickers": [
         "BABA"
@@ -4554,7 +4554,7 @@
       "classes": [
         "ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "Grayscale Ethereum Staking Min",

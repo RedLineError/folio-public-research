@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:26.063912+00:00",
+  "fetched_at": "2027-01-01T00:37:21.224953+00:00",
   "meta": {
     "filer": "TIGER GLOBAL MANAGEMENT LLC",
     "cik": "0001167483",
@@ -603,7 +603,7 @@
       "issuer_cik": "0001512673",
       "ticker": "XYZ",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Block",
       "tickers": [
         "XYZ"
@@ -611,7 +611,7 @@
       "classes": [
         "CL A"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "FERRARI N V",
@@ -1113,7 +1113,7 @@
       "issuer_cik": "0001969302",
       "ticker": "PONY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Pony AI",
       "tickers": [
         "PONY"
@@ -1121,7 +1121,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ACCELERANT HOLDINGS",

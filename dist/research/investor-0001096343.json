@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:27.433497+00:00",
+  "fetched_at": "2027-01-01T00:37:22.406179+00:00",
   "meta": {
     "filer": "MARKEL GROUP INC.",
     "cik": "0001096343",
@@ -876,7 +876,7 @@
       "issuer_cik": "0000835403",
       "ticker": "DEO",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Diageo",
       "tickers": [
         "DEO"
@@ -884,7 +884,7 @@
       "classes": [
         "SPON ADR NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "MASTERCARD INCORPORATED",
@@ -2897,7 +2897,7 @@
       "issuer_cik": "0000313838",
       "ticker": "SONY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Sony Group",
       "tickers": [
         "SONY"
@@ -2905,7 +2905,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "CARMAX INC",

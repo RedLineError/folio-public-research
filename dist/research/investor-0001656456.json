@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:19.657001+00:00",
+  "fetched_at": "2027-01-01T00:37:16.006654+00:00",
   "meta": {
     "filer": "Appaloosa LP",
     "cik": "0001656456",
@@ -339,7 +339,7 @@
       "issuer_cik": "0001577552",
       "ticker": "BABA",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Alibaba Group Holding",
       "tickers": [
         "BABA"
@@ -347,7 +347,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ORACLE CORP",
@@ -525,7 +525,7 @@
       "issuer_cik": "0001329099",
       "ticker": "BIDU",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Baidu",
       "tickers": [
         "BIDU"
@@ -533,7 +533,7 @@
       "classes": [
         "SPON ADR REP A"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "MODINE MFG CO",

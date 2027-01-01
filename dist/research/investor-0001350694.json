@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:18.864931+00:00",
+  "fetched_at": "2027-01-01T00:37:15.258772+00:00",
   "meta": {
     "filer": "Bridgewater Associates, LP",
     "cik": "0001350694",
@@ -1099,18 +1099,15 @@
       "cusips": [
         "G9460G101"
       ],
-      "issuer_cik": "0000314808",
-      "ticker": "VALWF",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Valaris",
-      "tickers": [
-        "VALWF"
-      ],
+      "tickers": [],
       "classes": [
         "CL A"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "MARATHON PETE CORP",
@@ -2227,7 +2224,7 @@
       "issuer_cik": "0001512673",
       "ticker": "XYZ",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Block",
       "tickers": [
         "XYZ"
@@ -2235,7 +2232,7 @@
       "classes": [
         "CL A"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SLB LIMITED",
@@ -2734,7 +2731,7 @@
       "issuer_cik": "0001786909",
       "ticker": "SBSW",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Sibanye Stillwater",
       "tickers": [
         "SBSW"
@@ -2742,7 +2739,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "FIRSTENERGY CORP",
@@ -4468,7 +4465,7 @@
       "issuer_cik": "0001086888",
       "ticker": "MFC",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Manulife Financial",
       "tickers": [
         "MFC"
@@ -4476,7 +4473,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "THE CIGNA GROUP",
@@ -4840,7 +4837,7 @@
       "issuer_cik": "0001131399",
       "ticker": "GSK",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Gsk",
       "tickers": [
         "GSK"
@@ -4848,7 +4845,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "AIRBNB INC",
@@ -11679,7 +11676,7 @@
       "issuer_cik": "0001140625",
       "ticker": "EQNR",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Equinor Asa",
       "tickers": [
         "EQNR"
@@ -11687,7 +11684,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "THOMSON REUTERS CORP",
@@ -11706,7 +11703,7 @@
       "issuer_cik": "0001075124",
       "ticker": "TRI",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Thomson Reuters",
       "tickers": [
         "TRI"
@@ -11714,7 +11711,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "FACTSET RESH SYS INC",
@@ -15363,7 +15360,7 @@
       "issuer_cik": "0001951089",
       "ticker": "CRML",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Critical Metals",
       "tickers": [
         "CRML"
@@ -15371,7 +15368,7 @@
       "classes": [
         "PUBCO ORD SHS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ASCENDIS PHARMA A/S",
@@ -16458,7 +16455,7 @@
       "issuer_cik": "0000844150",
       "ticker": "NWG",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "NatWest Group",
       "tickers": [
         "NWG"
@@ -16466,7 +16463,7 @@
       "classes": [
         "SPONS ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "DELTA AIR LINES INC",
@@ -17370,7 +17367,7 @@
       "issuer_cik": "0000943819",
       "ticker": "RMD",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Resmed",
       "tickers": [
         "RMD"
@@ -17378,7 +17375,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "CALIX INC",
@@ -17694,7 +17691,7 @@
       "issuer_cik": "0000886163",
       "ticker": "LGND",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Ligand Pharmaceuticals",
       "tickers": [
         "LGND"
@@ -17702,7 +17699,7 @@
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "QIAGEN NV",
@@ -18198,7 +18195,7 @@
       "issuer_cik": "0000066570",
       "ticker": "MSA",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "MSA Safety",
       "tickers": [
         "MSA"
@@ -18206,7 +18203,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "RELIANCE INC",
@@ -19293,7 +19290,7 @@
       "issuer_cik": "0001748790",
       "ticker": "AMCR",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Amcor",
       "tickers": [
         "AMCR"
@@ -19301,7 +19298,7 @@
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SYMBOTIC INC",
@@ -19938,7 +19935,7 @@
       "issuer_cik": "0001144800",
       "ticker": "TAC",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Transalta",
       "tickers": [
         "TAC"
@@ -19946,7 +19943,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "MACYS INC",
@@ -20658,7 +20655,7 @@
       "issuer_cik": "0000051434",
       "ticker": "IP",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "International Paper",
       "tickers": [
         "IP"
@@ -20666,7 +20663,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "WYNDHAM HOTELS & RESORTS INC",
@@ -20973,7 +20970,7 @@
       "issuer_cik": "0000718940",
       "ticker": "BCE",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Bce",
       "tickers": [
         "BCE"
@@ -20981,7 +20978,7 @@
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SK HYNIX INC",
@@ -21000,7 +20997,7 @@
       "issuer_cik": "0002120882",
       "ticker": "SKHY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "SK hynix",
       "tickers": [
         "SKHY"
@@ -21008,7 +21005,7 @@
       "classes": [
         "AMERICAN DEPOSIT"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ASTRAZENECA PLC",
@@ -23211,7 +23208,7 @@
       "issuer_cik": "0001022837",
       "ticker": "SMFG",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Sumitomo Mitsui Financial Group",
       "tickers": [
         "SMFG"
@@ -23219,7 +23216,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "NEXTERA ENERGY INC",
@@ -24099,7 +24096,7 @@
       "issuer_cik": "0000312069",
       "ticker": "BCS",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Barclays",
       "tickers": [
         "BCS"
@@ -24107,7 +24104,7 @@
       "classes": [
         "ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "CLEAR SECURE INC",
@@ -24234,7 +24231,7 @@
       "issuer_cik": "0001395064",
       "ticker": "TAK",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Takeda Pharmaceutical",
       "tickers": [
         "TAK"
@@ -24242,7 +24239,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "DOXIMITY INC",
@@ -24366,7 +24363,7 @@
       "issuer_cik": "0000886986",
       "ticker": "TECK",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Teck Resources",
       "tickers": [
         "TECK"
@@ -24374,7 +24371,7 @@
       "classes": [
         "CL B"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "TRANE TECHNOLOGIES PLC",
@@ -30081,7 +30078,7 @@
       "issuer": "MARKETAXESS HLDGS INC",
       "title": "COM",
       "cusip": "57060D108",
-      "ticker": "MKTX",
+      "ticker": null,
       "put_call": "",
       "shares_before": 7024.0,
       "shares_after": 0.0,
@@ -31201,7 +31198,7 @@
       "issuer": "VALARIS LTD",
       "title": "CL A",
       "cusip": "G9460G101",
-      "ticker": "VALWF",
+      "ticker": null,
       "put_call": "",
       "shares_before": 321713.0,
       "shares_after": 1183658.0,

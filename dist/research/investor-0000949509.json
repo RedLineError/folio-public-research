@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:28.270692+00:00",
+  "fetched_at": "2027-01-01T00:37:23.445017+00:00",
   "meta": {
     "filer": "OAKTREE CAPITAL MANAGEMENT LP",
     "cik": "0000949509",
@@ -1111,7 +1111,7 @@
       "issuer_cik": "0001144800",
       "ticker": "TAC",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Transalta",
       "tickers": [
         "TAC"
@@ -1119,7 +1119,7 @@
       "classes": [
         "COMMON STOCK"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "VISTEON CORP",
@@ -1498,7 +1498,7 @@
       "issuer_cik": "0001512673",
       "ticker": "XYZ",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Block",
       "copy_eligible": false
     },
@@ -3050,7 +3050,7 @@
       "issuer_cik": "0000932470",
       "ticker": "TEO",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Telecom Argentina Sa",
       "tickers": [
         "TEO"
@@ -3058,7 +3058,7 @@
       "classes": [
         "COMMON STOCK"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "REVOLUTION MEDICINES INC",
@@ -3176,7 +3176,7 @@
       "issuer_cik": "0001577552",
       "ticker": "BABA",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Alibaba Group Holding",
       "copy_eligible": false
     },

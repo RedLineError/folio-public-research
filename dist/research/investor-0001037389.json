@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:25.761376+00:00",
+  "fetched_at": "2027-01-01T00:37:20.917803+00:00",
   "meta": {
     "filer": "RENAISSANCE TECHNOLOGIES LLC",
     "cik": "0001037389",
@@ -2808,7 +2808,7 @@
       "issuer_cik": "0001004315",
       "ticker": "NGG",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "National Grid",
       "tickers": [
         "NGG"
@@ -2816,7 +2816,7 @@
       "classes": [
         "SPONSORED ADR NE"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SPDR SERIES TRUST",
@@ -5589,7 +5589,7 @@
       "issuer_cik": "0001434265",
       "ticker": "GMAB",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Genmab A/s",
       "tickers": [
         "GMAB"
@@ -5597,7 +5597,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ABERCROMBIE & FITCH CO",
@@ -6261,7 +6261,7 @@
       "issuer_cik": "0001038683",
       "ticker": "RYAAY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Ryanair Holdings",
       "tickers": [
         "RYAAY"
@@ -6269,7 +6269,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "WALMART INC",
@@ -6531,7 +6531,7 @@
       "issuer_cik": "0001791706",
       "ticker": "LI",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Li Auto",
       "tickers": [
         "LI"
@@ -6539,7 +6539,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "NEXTERA ENERGY INC",
@@ -7496,7 +7496,7 @@
       "issuer_cik": "0000217410",
       "ticker": "UL",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Unilever",
       "tickers": [
         "UL"
@@ -7504,7 +7504,7 @@
       "classes": [
         "SPON ADR NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "BEST BUY INC",
@@ -8033,7 +8033,7 @@
       "issuer_cik": "0001140625",
       "ticker": "EQNR",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Equinor Asa",
       "tickers": [
         "EQNR"
@@ -8041,7 +8041,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "MADISON SQUARE GRDN SPRT COR",
@@ -8567,7 +8567,7 @@
       "issuer_cik": "0001744676",
       "ticker": "TME",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Tencent Music Entertainment Group",
       "tickers": [
         "TME"
@@ -8575,7 +8575,7 @@
       "classes": [
         "SPON ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "HARMONY BIOSCIENCES HLDGS IN",
@@ -9317,7 +9317,7 @@
       "issuer_cik": "0001651308",
       "ticker": "ONC",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "BeOne Medicines",
       "tickers": [
         "ONC"
@@ -9325,7 +9325,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "PTC THERAPEUTICS INC",
@@ -9398,7 +9398,7 @@
       "issuer_cik": "0001159152",
       "ticker": "JHX",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "James Hardie Industries",
       "tickers": [
         "JHX"
@@ -9406,7 +9406,7 @@
       "classes": [
         "ORD SHS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "AFLAC INC",
@@ -10345,7 +10345,7 @@
       "issuer_cik": "0001483994",
       "ticker": "HTHT",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "H World Group",
       "tickers": [
         "HTHT"
@@ -10353,7 +10353,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "BIGLARI HLDGS INC",
@@ -10453,18 +10453,15 @@
       "cusips": [
         "57060D108"
       ],
-      "issuer_cik": "0001278021",
-      "ticker": "MKTX",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Marketaxess Holdings",
-      "tickers": [
-        "MKTX"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Marketaxess Hldgs",
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "CANADIAN NAT RES LTD MED TER",
@@ -11393,7 +11390,7 @@
       "issuer_cik": "0001395064",
       "ticker": "TAK",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Takeda Pharmaceutical",
       "tickers": [
         "TAK"
@@ -11401,7 +11398,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "MORNINGSTAR INC",
@@ -11663,7 +11660,7 @@
       "issuer_cik": "0001786909",
       "ticker": "SBSW",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Sibanye Stillwater",
       "tickers": [
         "SBSW"
@@ -11671,7 +11668,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "FIRSTENERGY CORP",
@@ -11795,7 +11792,7 @@
       "issuer_cik": "0001086888",
       "ticker": "MFC",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Manulife Financial",
       "tickers": [
         "MFC"
@@ -11803,7 +11800,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "GRIFFON CORP",
@@ -12602,7 +12599,7 @@
       "issuer_cik": "0001089113",
       "ticker": "HSBC",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Hsbc Holdings",
       "tickers": [
         "HSBC"
@@ -12610,7 +12607,7 @@
       "classes": [
         "SPON ADR NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "BANK OZK LITTLE ROCK ARK",
@@ -12734,7 +12731,7 @@
       "issuer_cik": "0000078150",
       "ticker": "PHI",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Pldt",
       "tickers": [
         "PHI"
@@ -12742,7 +12739,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SYMBOTIC INC",
@@ -15311,7 +15308,7 @@
       "issuer_cik": "0000929869",
       "ticker": "RELX",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Relx",
       "tickers": [
         "RELX"
@@ -15319,7 +15316,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "GLOBE LIFE INC",
@@ -17649,7 +17646,7 @@
       "issuer_cik": "0001131399",
       "ticker": "GSK",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Gsk",
       "tickers": [
         "GSK"
@@ -17657,7 +17654,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "PEDIATRIX MEDICAL GROUP INC",
@@ -18506,7 +18503,7 @@
       "issuer_cik": "0000943819",
       "ticker": "RMD",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Resmed",
       "tickers": [
         "RMD"
@@ -18514,7 +18511,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "APPFOLIO INC",
@@ -19338,7 +19335,7 @@
       "issuer_cik": "0001372612",
       "ticker": "BOX",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Box",
       "tickers": [
         "BOX"
@@ -19346,7 +19343,7 @@
       "classes": [
         "CL A"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "WATERSTONE FINL INC MD",
@@ -21847,7 +21844,7 @@
       "issuer_cik": "0001232384",
       "ticker": "TRP",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Tc Energy",
       "tickers": [
         "TRP"
@@ -21855,7 +21852,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "HOST HOTELS & RESORTS INC",
@@ -22168,7 +22165,7 @@
       "issuer_cik": "0001163653",
       "ticker": "NMR",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Nomura Holdings",
       "tickers": [
         "NMR"
@@ -22176,7 +22173,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "PHIBRO ANIMAL HEALTH CORP",
@@ -23197,7 +23194,7 @@
       "issuer_cik": "0001160106",
       "ticker": "LYG",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Lloyds Banking Group",
       "tickers": [
         "LYG"
@@ -23205,7 +23202,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "QCR HLDGS INC",
@@ -23623,7 +23620,7 @@
       "issuer_cik": "0001723690",
       "ticker": "BILI",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Bilibili",
       "tickers": [
         "BILI"
@@ -23631,7 +23628,7 @@
       "classes": [
         "SPONS ADS REP Z"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "GRINDR INC",
@@ -24156,7 +24153,7 @@
       "issuer_cik": "0001097362",
       "ticker": "SLF",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Sun Life Financial",
       "tickers": [
         "SLF"
@@ -24164,7 +24161,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "BALL CORP",
@@ -24951,7 +24948,7 @@
       "issuer_cik": "0001421876",
       "ticker": "LKFT",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Lakefront Biotherapeutics NV",
       "tickers": [
         "LKFT"
@@ -24959,7 +24956,7 @@
       "classes": [
         "SPON ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "LANTHEUS HLDGS INC",
@@ -28057,7 +28054,7 @@
       "issuer_cik": "0001022837",
       "ticker": "SMFG",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Sumitomo Mitsui Financial Group",
       "tickers": [
         "SMFG"
@@ -28065,7 +28062,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "AVEPOINT INC",
@@ -28507,7 +28504,7 @@
       "issuer_cik": "0001666175",
       "ticker": "FTS",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Fortis",
       "tickers": [
         "FTS"
@@ -28515,7 +28512,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "TRANSALTA CORP",
@@ -28534,7 +28531,7 @@
       "issuer_cik": "0001144800",
       "ticker": "TAC",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Transalta",
       "tickers": [
         "TAC"
@@ -28542,7 +28539,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SOHU COM LTD",
@@ -28643,7 +28640,7 @@
       "issuer_cik": "0000863110",
       "ticker": "ARTNA",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Artesian Resources",
       "tickers": [
         "ARTNA"
@@ -28651,7 +28648,7 @@
       "classes": [
         "CL A"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ASBURY AUTOMOTIVE GROUP INC",
@@ -31330,7 +31327,7 @@
       "issuer_cik": "0001546066",
       "ticker": "PBA",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Pembina Pipeline",
       "tickers": [
         "PBA"
@@ -31338,7 +31335,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "YORK WTR CO",
@@ -31996,7 +31993,7 @@
       "issuer_cik": "0001799191",
       "ticker": "STLN",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Starling Oncology",
       "tickers": [
         "STLN"
@@ -32004,7 +32001,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "STATE STR SPDR DOW JONES IND",
@@ -34225,7 +34222,7 @@
       "issuer_cik": "0001741530",
       "ticker": "QFIN",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Qfin Holdings",
       "tickers": [
         "QFIN"
@@ -34233,7 +34230,7 @@
       "classes": [
         "AMERICAN DEP"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "TELEFONAKTIEBOLAGET LM ERICS",
@@ -34462,7 +34459,7 @@
       "issuer_cik": "0000862831",
       "ticker": "FISI",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Financial Institutions",
       "tickers": [
         "FISI"
@@ -34470,7 +34467,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "KINGSTONE COS INC",
@@ -35233,7 +35230,7 @@
       "issuer_cik": "0001505065",
       "ticker": "BWAY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Brainsway",
       "tickers": [
         "BWAY"
@@ -35241,7 +35238,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ALBERTSONS COMPANIES INC",
@@ -36190,7 +36187,7 @@
       "issuer_cik": "0000844150",
       "ticker": "NWG",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "NatWest Group",
       "tickers": [
         "NWG"
@@ -36198,7 +36195,7 @@
       "classes": [
         "SPONS ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "GORMAN RUPP CO",
@@ -37129,7 +37126,7 @@
       "issuer_cik": "0000715153",
       "ticker": "HMC",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Honda Motor",
       "tickers": [
         "HMC"
@@ -37137,7 +37134,7 @@
       "classes": [
         "ADR ECH CNV IN 3"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "CHECK POINT SOFTWARE TECH LT",
@@ -40613,7 +40610,7 @@
       "issuer_cik": "0001815846",
       "ticker": "MNSO",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "MINISO Group Holding",
       "tickers": [
         "MNSO"
@@ -40621,7 +40618,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "EURODRY LTD",
@@ -45998,7 +45995,7 @@
       "issuer_cik": "0002083632",
       "ticker": "OCTV",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Octave Intelligence",
       "tickers": [
         "OCTV"
@@ -46006,7 +46003,7 @@
       "classes": [
         "ORD SHS CL B"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "NATIONAL FUEL GAS CO",
@@ -48074,7 +48071,7 @@
       "issuer_cik": "0000886163",
       "ticker": "LGND",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Ligand Pharmaceuticals",
       "tickers": [
         "LGND"
@@ -48082,7 +48079,7 @@
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "FARMLAND PARTNERS INC",
@@ -49556,7 +49553,7 @@
       "issuer_cik": "0001867102",
       "ticker": "EVTL",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Vertical Aerospace",
       "tickers": [
         "EVTL"
@@ -49564,7 +49561,7 @@
       "classes": [
         "SHS NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SHATTUCK LABS INC",
@@ -50069,7 +50066,7 @@
       "issuer_cik": "0001094517",
       "ticker": "TM",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Toyota Motor Corp/",
       "tickers": [
         "TM"
@@ -50077,7 +50074,7 @@
       "classes": [
         "ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "VALHI INC NEW",
@@ -50174,7 +50171,7 @@
       "issuer_cik": "0000312069",
       "ticker": "BCS",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Barclays",
       "tickers": [
         "BCS"
@@ -50182,7 +50179,7 @@
       "classes": [
         "ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "LUXFER HLDGS PLC",
@@ -51101,7 +51098,7 @@
       "issuer_cik": "0001810997",
       "ticker": "XPEV",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Xpeng",
       "tickers": [
         "XPEV"
@@ -51109,7 +51106,7 @@
       "classes": [
         "ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "MOOG INC",
@@ -51389,7 +51386,7 @@
       "issuer_cik": "0001648257",
       "ticker": "HCM",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "HUTCHMED (China)",
       "tickers": [
         "HCM"
@@ -51397,7 +51394,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SECURITY NATL FINL CORP",
@@ -53703,7 +53700,7 @@
       "issuer_cik": "0001400891",
       "ticker": "IHRT",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "iHeartMedia",
       "tickers": [
         "IHRT"
@@ -53711,7 +53708,7 @@
       "classes": [
         "COM CL A"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ISHARES TR",
@@ -54341,7 +54338,7 @@
       "issuer_cik": "0001431852",
       "ticker": "OGG",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Osisko Gold Group",
       "tickers": [
         "OGG"
@@ -54349,7 +54346,7 @@
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "VOX ROYALTY CORP",
@@ -56848,7 +56845,7 @@
       "issuer_cik": "0000314590",
       "ticker": "SSL",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Sasol",
       "tickers": [
         "SSL"
@@ -56856,7 +56853,7 @@
       "classes": [
         "SPONSORED ADR"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "FIFTH DIST BANCORP INC",
@@ -58921,7 +58918,7 @@
       "issuer_cik": "0001269238",
       "ticker": "TCOM",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Trip.com Group",
       "tickers": [
         "TCOM"
@@ -58929,7 +58926,7 @@
       "classes": [
         "ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "PEGASYSTEMS INC",
@@ -59002,7 +58999,7 @@
       "issuer_cik": "0002001557",
       "ticker": "INVVQ",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Innventure",
       "tickers": [
         "INVVQ"
@@ -59010,7 +59007,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "PCB BANCORP",
@@ -62629,18 +62626,15 @@
       "cusips": [
         "G9460G101"
       ],
-      "issuer_cik": "0000314808",
-      "ticker": "VALWF",
-      "ticker_source": "name",
-      "ticker_check": false,
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
       "name": "Valaris",
-      "tickers": [
-        "VALWF"
-      ],
+      "tickers": [],
       "classes": [
         "CL A"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "BCE INC",
@@ -62659,7 +62653,7 @@
       "issuer_cik": "0000718940",
       "ticker": "BCE",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Bce",
       "tickers": [
         "BCE"
@@ -62667,7 +62661,7 @@
       "classes": [
         "COM NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "HIGHPEAK ENERGY INC",
@@ -64999,14 +64993,11 @@
       "cusips": [
         "95075A107"
       ],
-      "issuer_cik": "0001785530",
-      "ticker": "AMBX",
-      "ticker_source": "name",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
       "name": "Werewolf Therapeutics",
-      "tickers": [
-        "AMBX"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
@@ -67828,7 +67819,7 @@
       "issuer_cik": "0001861737",
       "ticker": "HSAI",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Hesai Group",
       "tickers": [
         "HSAI"
@@ -67836,7 +67827,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "IMAGENEBIO INC",
@@ -68437,7 +68428,7 @@
       "issuer_cik": "0001826889",
       "ticker": "BODI",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Beachbody Company",
       "tickers": [
         "BODI"
@@ -68445,7 +68436,7 @@
       "classes": [
         "COM CL A NEW"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "GRAFTECH INTL LTD SR NT",
@@ -71169,7 +71160,7 @@
       "issuer_cik": "0001762303",
       "ticker": "RCEL",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "AVITA Medical",
       "tickers": [
         "RCEL"
@@ -71177,7 +71168,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "BOSTON OMAHA CORP",
@@ -72375,14 +72366,11 @@
       "cusips": [
         "74584P301"
       ],
-      "issuer_cik": "0001574235",
-      "ticker": "MTXL",
-      "ticker_source": "name",
+      "ticker": null,
+      "ticker_source": "none",
       "ticker_check": true,
       "name": "Pulmatrix",
-      "tickers": [
-        "MTXL"
-      ],
+      "tickers": [],
       "classes": [
         "COM"
       ],
@@ -73845,18 +73833,18 @@
       "cusips": [
         "G7006A109"
       ],
-      "issuer_cik": "0001899830",
-      "ticker": "PERFF",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Perfect",
+      "issuer_cik": "0001849221",
+      "ticker": "PMNT",
+      "ticker_source": "name-prefix",
+      "ticker_check": true,
+      "name": "Perfect Moment",
       "tickers": [
-        "PERFF"
+        "PMNT"
       ],
       "classes": [
         "CL A ORD SHS"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "AQUABOUNTY TECHNOLOGIES INC",
@@ -74847,7 +74835,7 @@
       "issuer_cik": "0001372514",
       "ticker": "KPRX",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Kiora Pharmaceuticals",
       "tickers": [
         "KPRX"
@@ -74855,7 +74843,7 @@
       "classes": [
         "COM"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "CIBUS INC",
@@ -86097,7 +86085,7 @@
       "issuer": "PERFECT CORP",
       "title": "CL A ORD SHS",
       "cusip": "G7006A109",
-      "ticker": "PERFF",
+      "ticker": "PMNT",
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 67600.0,
@@ -92243,7 +92231,7 @@
       "issuer": "DIGITALBRIDGE GROUP INC",
       "title": "CL A NEW",
       "cusip": "25401T603",
-      "ticker": "DBRHP",
+      "ticker": null,
       "put_call": "",
       "shares_before": 34176.0,
       "shares_after": 0.0,
@@ -97479,7 +97467,7 @@
       "issuer": "MARKETAXESS HLDGS INC",
       "title": "COM",
       "cusip": "57060D108",
-      "ticker": "MKTX",
+      "ticker": null,
       "put_call": "",
       "shares_before": 200000.0,
       "shares_after": 282000.0,
@@ -121489,7 +121477,7 @@
       "issuer": "VALARIS LTD",
       "title": "CL A",
       "cusip": "G9460G101",
-      "ticker": "VALWF",
+      "ticker": null,
       "put_call": "",
       "shares_before": 67400.0,
       "shares_after": 8500.0,
@@ -128167,7 +128155,7 @@
       "issuer": "WEREWOLF THERAPEUTICS INC",
       "title": "COM",
       "cusip": "95075A107",
-      "ticker": "AMBX",
+      "ticker": null,
       "put_call": "",
       "shares_before": 674632.0,
       "shares_after": 550935.0,
@@ -129399,7 +129387,7 @@
       "issuer": "PULMATRIX INC",
       "title": "COM",
       "cusip": "74584P301",
-      "ticker": "MTXL",
+      "ticker": null,
       "put_call": "",
       "shares_before": 122698.0,
       "shares_after": 120220.0,

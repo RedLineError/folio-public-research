@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:20.860162+00:00",
+  "fetched_at": "2027-01-01T00:37:17.149629+00:00",
   "meta": {
     "filer": "SOROS FUND MANAGEMENT LLC",
     "cik": "0001029160",
@@ -605,18 +605,15 @@
       "cusips": [
         "57060D108"
       ],
-      "issuer_cik": "0001278021",
-      "ticker": "MKTX",
-      "ticker_source": "name",
-      "ticker_check": false,
-      "name": "Marketaxess Holdings",
-      "tickers": [
-        "MKTX"
-      ],
+      "ticker": null,
+      "ticker_source": "none",
+      "ticker_check": true,
+      "name": "Marketaxess Hldgs",
+      "tickers": [],
       "classes": [
         "COM"
       ],
-      "copy_eligible": true
+      "copy_eligible": false
     },
     {
       "issuer": "NVIDIA CORPORATION",
@@ -932,7 +929,7 @@
       "issuer_cik": "0002120882",
       "ticker": "SKHY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "SK hynix",
       "tickers": [
         "SKHY"
@@ -940,7 +937,7 @@
       "classes": [
         "AMERICAN DEPOSIT"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "EXPEDIA GROUP INC",
@@ -4418,7 +4415,7 @@
       "issuer_cik": "0001969302",
       "ticker": "PONY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Pony AI",
       "copy_eligible": false
     },
@@ -5840,7 +5837,7 @@
       "issuer_cik": "0001159152",
       "ticker": "JHX",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "James Hardie Industries",
       "tickers": [
         "JHX"
@@ -5848,7 +5845,7 @@
       "classes": [
         "ORD SHS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "FORTUNE BRANDS INNOVATIONS I",
@@ -6164,7 +6161,7 @@
       "issuer_cik": "0001969302",
       "ticker": "PONY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Pony AI",
       "tickers": [
         "PONY"
@@ -6172,7 +6169,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "PRIMORIS SVCS CORP",
@@ -6840,7 +6837,7 @@
       "issuer": "MARKETAXESS HLDGS INC",
       "title": "COM",
       "cusip": "57060D108",
-      "ticker": "MKTX",
+      "ticker": null,
       "put_call": "",
       "shares_before": 0.0,
       "shares_after": 488804.0,
@@ -8268,7 +8265,7 @@
       "issuer": "DIGITALBRIDGE GROUP INC",
       "title": "CL A NEW",
       "cusip": "25401T603",
-      "ticker": "DBRHP",
+      "ticker": null,
       "put_call": "",
       "shares_before": 4118793.0,
       "shares_after": 0.0,

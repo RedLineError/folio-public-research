@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:20.051841+00:00",
+  "fetched_at": "2027-01-01T00:37:16.373556+00:00",
   "meta": {
     "filer": "Third Point LLC",
     "cik": "0001040273",
@@ -150,7 +150,7 @@
       "issuer_cik": "0001512673",
       "ticker": "XYZ",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Block",
       "tickers": [
         "XYZ"
@@ -158,7 +158,7 @@
       "classes": [
         "CL A"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "MICROSOFT CORP",

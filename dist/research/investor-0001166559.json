@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:27.653702+00:00",
+  "fetched_at": "2027-01-01T00:37:22.620545+00:00",
   "meta": {
     "filer": "GATES FOUNDATION TRUST",
     "cik": "0001166559",
@@ -255,7 +255,7 @@
       "issuer_cik": "0000910631",
       "ticker": "KOF",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Coca Cola Femsa Sab De Cv",
       "tickers": [
         "KOF"
@@ -263,7 +263,7 @@
       "classes": [
         "SPONS ADS REP"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "WASTE CONNECTIONS INC",

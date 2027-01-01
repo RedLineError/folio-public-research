@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:19.847105+00:00",
+  "fetched_at": "2027-01-01T00:37:16.120382+00:00",
   "meta": {
     "filer": "BAUPOST GROUP LLC/MA",
     "cik": "0001061768",
@@ -393,7 +393,7 @@
       "issuer_cik": "0001526125",
       "ticker": "GDS",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "GDS Holdings",
       "tickers": [
         "GDS"
@@ -401,7 +401,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "SITEONE LANDSCAPE SUPPLY INC",

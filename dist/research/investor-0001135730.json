@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T18:47:26.333997+00:00",
+  "fetched_at": "2027-01-01T00:37:21.426423+00:00",
   "meta": {
     "filer": "COATUE MANAGEMENT LLC",
     "cik": "0001135730",
@@ -363,7 +363,7 @@
       "issuer_cik": "0002120882",
       "ticker": "SKHY",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "SK hynix",
       "tickers": [
         "SKHY"
@@ -371,7 +371,7 @@
       "classes": [
         "AMERICAN DEPOSIT"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "ALPHABET INC",
@@ -1305,7 +1305,7 @@
       "issuer_cik": "0001577552",
       "ticker": "BABA",
       "ticker_source": "name",
-      "ticker_check": true,
+      "ticker_check": false,
       "name": "Alibaba Group Holding",
       "tickers": [
         "BABA"
@@ -1313,7 +1313,7 @@
       "classes": [
         "SPONSORED ADS"
       ],
-      "copy_eligible": false
+      "copy_eligible": true
     },
     {
       "issuer": "RINGCENTRAL INC",
